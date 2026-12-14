@@ -1,6 +1,465 @@
 {
- "updated": "2026-12-13T08:15+00:00",
+ "updated": "2026-12-14T01:35+00:00",
  "news": [
+  {
+   "id": "4eae2a7432d3",
+   "title": "Artificial intelligence is changing the job market: What do young people need to prepare for?",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjRkS05Yc3hpU2huazBjQzV3MjhpZTNIV2dMMGc3dzk1UzBBNmNGV3FqR2VqMy1BRDZDVGRxazhDaVVqU20yaktSVnFTZ1p0ZlhTOUdDMGFlOE95SHlxMmdscWlub0dQd0VmZDBYMTNPY2Yzc2loaFhTVGwzMkZldkU2LThyMFJldlMtN1V4Q0lIRHk3dVlKRWxsYVVVdw?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-14T01:31+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "8e549c8162ba",
+   "title": "Ethereum core developers discuss new post-quantum solution, planning to implement consensus layer upgrade in Q1 2027.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVVJXcXRyOGFmaHB6TmM3WUh0dE9CR210eXFhUjI3cnY5V0g0UEVhTGtpVmxtcGRDSTVrTDN6eHlRMDBfVlZQS2cwQlU4ZDVxWGZlQVVHZEE3Yjh5aVlEeUs1VlA3NDVCVzQzeEdQTUZZMnZoeEduc0JmcXc2S3JfS3FLRFhtSWhsZHgteGJDQkR3Z3ZYRFRCRU0yX3FnY09mMTdaU1MzbEhMeUN3M0UxYl8zaUI?oc=5",
+   "source": "深潮TechFlow",
+   "published": "2026-12-14T01:30+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "c88bf88d7b6b",
+   "title": "Riaz Ahmed Mohammed Sait on Building Accountable AI into Enterprise Compensation Systems",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVE0wMnZXT1hkQjdWVm13eW1Mc2xJekZpRFMyN3h4TTdwTERrdUxmNTVqVVZxMWszenRpT2c2bTNPVlZYb19QUVBPSHNNSXM3UG1wb0ozWlQ4SXpERWhpUklNTnUtR29ZM3hHZTVDMTFXRmFJQUhPU1VPRGg1NTlLYmdmU0J4YjFOT2xxd3F1NmRjSGgxV25iMVJTZzdqT1lXX2YxY1NfNUZzaUhtSHluS3VPRQ?oc=5",
+   "source": "TechBullion",
+   "published": "2026-12-14T01:26+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "4f551eb6841a",
+   "title": "IBM Targets $5 Billion Quantum Computing Backlog by 2030",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ra256NTdtZ3dPUVZEOXhRcER1LVFuQldJUWRnM3FNS2FRVU9VNG9pdk1DZG5fLWxwU0NZV2JYakN6V0JfLW5ubi1HenJpejFGV3duRmhoTG9RczUzTVYwbi1DdnhJNDQ?oc=5",
+   "source": "www.thelec.net",
+   "published": "2026-12-14T01:10+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "acfa796c904c",
+   "title": "Aton Applies Post-Quantum Cryptography to Stablecoin and Tokenized Securities Platform… Targets Financial Sector Next Year",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZeWZUalhhc0pIVGtkejVyb3Y4N1R0OFM1VkR1SFZNRnd0VkxleUxmRnlaNzdNeFZZRkdCM0RUMnA2UkpsM2NKNEwtcTRxVGxBU3lMVzNDVG55b2FBZDhEd2hnMnVhMl9feXVN?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-14T00:16+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "b0bb94824675",
+   "title": "What the NSA’s advisory means for encryption",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWJPSG9rVnl3cWs5bFZPVzZIN3dBOVBfeGNWQ3lGYW1jTWxiV3B3WkVFanRtTGQ2bW1MektvbkQ1M2FzcjNrcVd4MWxiQTh2cXpMRTY3cWo1NTVUbEVuaVAwazVfbEZKR1dPMGcwSWpxY21SWldhMExIeWNpS2RhbUdfTEM?oc=5",
+   "source": "The Strategist | ASPI's analysis and commentary site",
+   "published": "2026-12-14T00:02+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "7bc7e14af24b",
+   "title": "Carney in Miami for G20 summit hosted by Trump; pushes for AI safeguards",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55ZGo3d2EtaTR2RElOdEsyQVBUOWxydXVZWjdjZkM1NWc1NkdtYUZYLTQzREJuR3J1YkdDY2tTWUpPcDlKNmxxUGhmbWdsSEFvLWpNeE43eXNFRllxNHpMQjd5QUpkNGpFUzdxYVBBYzdpN1N5ZjhiUHJva3RIMDg?oc=5",
+   "source": "Yahoo News Canada",
+   "published": "2026-12-13T23:48+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "4b5cccc35a5a",
+   "title": "Bitcoin developers urge urgent fork for post-quantum signatures, P-521 curve",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb2dNVDRyRGtJNFZjbTA5a3I0QUl5bWwwdi1wRWlldDFGcnpfQkpNWGdRV01wLTNhWlUxR01XV3EzUzRFX1lTS3AxNk1mbTdFeExIUE8ydXdJaTZsTzd0TnZONkk4VkhMRFRpSlRFbnBwVk1MQ1k2eW5nQWkxbHFNNzEtcEptbTIxVldHZjdONFZNN3hDRFRLc2N3b2g4cFRjWjl3NGhB?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-13T23:27+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "cd520bf99c90",
+   "title": "Strategy on Demand: Enterprise OS with Machine to Machine Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlpHTmtGd1MwbDAwT25xNkxZMlp6ZEplMXJRc2ZmcEI5b09lVjR0YWpxNDdQM1VHTXVqVmdOMW03S0xJVmp4cEFnSThxRlhXMG9YRldaWVVVenVWd1RQbWpDcVFwdmNDMzZTTzA0cVdobm5ibTRIbWh0V0ZuMHozWFoxelZ4NmFnMy1DaGxSRTFTdTdOR2NzODAxejJHRnJwVDRac2g3RTQ3UW9PajQtcWpB?oc=5",
+   "source": "The University of Chicago Booth School of Business",
+   "published": "2026-12-13T23:25+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "0b00aa6017f7",
+   "title": "LEADING TECHNOLOGY WITH PURPOSE — BEYOND PRODUCTIVITY: THE NEXT CHAPTER OF ENTERPRISE AI",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa2ozWjFwVlJvYnltRzMyaDNYS2NWcmtvd1FlNHIxZlJFV3JFQXg1amZ6V0g1a0J4YmIxQzROS3MtNi1xSGFMYkxwNUZIRDZfeV9FRFRzTWJZV3FmSkxrcTVYcU11UmNMalhKTi1xTzFqVUhnQnU5NDg4NC1wSWh6Q0ZSdmdyMEM1SGZiQ3FDaWo3TlluRlJGckNEUlBOa21YV3doNklVRG1XZ2tCYllGN2c0RkI2SVZzRTFnR2hPVi0tdUtaQVoyUHRuZw?oc=5",
+   "source": "The Edge Malaysia",
+   "published": "2026-12-13T23:03+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "49fe89dd2e62",
+   "title": "The Post-Quantum Push Runs Into Enterprise Reality",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmVJeHotRDhwU3o4cFBTLVczRS0xM0ZOcGRDdjlZTGExZklXTXhSM2VoM29FWmhYSUx0U1JOeVFubVRyQ2lVek1idmc4UFdPbWdlUG1BNWxYUEpCY3BvTlVBbTVyODZJdTctdExUTDhNNkp6ekUxSEdNeTF3ZHNlRFkzWVBNTVNqdkJ4QlZDYXI?oc=5",
+   "source": "BankInfoSecurity",
+   "published": "2026-12-13T22:59+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "8e1464ab6793",
+   "title": "SA Asks: What's the best-positioned quantum computing stock right now? (IBM)",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOVdfaUJwUkxmODZfbnBnaEJzMlllNVJwWFRIeUotMTdGMmZNbVRGWHlNRXVpd3VUQWNaVHNHc250X0tyVk81U19rUERRSXJLSEVCRUxlR0FyRDBRSWpEX2RPNWdrODZLZFlCRDVUNjEtd3lvQkVJeGRzcnhlT1p5SHdTQUhRNzlxcHRaR2lWcldHRXh4bktaVEZCU01wbGVwb0FTWEt3bnY?oc=5",
+   "source": "Seeking Alpha",
+   "published": "2026-12-13T22:40+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "6c89796d16b3",
+   "title": "Post-Quantum Sheep (PQS) - $0.00001079",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5YXh4RHI4V2V0UmZ2elN6a2VLNFluZ2IzZXU3eVlzWW40MVNLSVR1Q0xfRnEyQTNjbnEtZ0VPU3llcmZ3U0JqZkxZRkhZMThIa0lfWGlFMk9HVklXWnd2Zjh6cTRmNUpCMGpZT3cyQkE?oc=5",
+   "source": "Bleap",
+   "published": "2026-12-13T22:36+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "97b7f5a19f40",
+   "title": "Kevin O’Leary Predicts Quantum Computing Will Become ‘Major Part’ of Crypto Conversation in 2027: ‘I’d Suggest Finding a Way to Own Some’",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRElBekF1Y3Njc2FyN0pMUzNoZ3J4NmZOVDRieGFRUzFlaFhJRWxRbGpjVDIxeDhIa0JoX2FPTDdJQ1k1a2w2T2pMeTNQT1E0TFFDejkxTkxEd29vMVYtZklVWUI0RkJLSkFtRDVMb3liMy1La2JGZ1ZfVWdGUzVlR2ZnOVRScXZsRzc0TnZOTEhCS3dOeG93bWpOaw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-13T22:30+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "3f5ec09ac07e",
+   "title": "Sui says stablecoin transfers signed with post-quantum keys now cost zero gas",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KVnF4QmVGSXY1cW1BemhvcWJTZWpNbTBleHRmVUwyQXJGeTFRd0tKMFp4UjZsM3dnaVl5VndwRHlTcW10cUZOVnFqVWFGVndMTUd0bXRNQlZndllKVDlJSS1rMmZhRnlXZzdUdWxLWldXaHp3YUhQbQ?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-13T21:39+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "53e7888c5801",
+   "title": "BlueStar Machine Learning and Quantum Computing Index: 5 Adds, 4 Deletes & US$1.65bn Trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU0xILW5yZ2NhV2NnQV9aeV9BeDJNUkNYY050SElvQUExRjVZb2JBM0xTSTJmN2N6YUpPWEY5UDlfbWVwcEMtalZHS0NaUVozaG9sTUhfTW1pMkhjVHJLRERLZnIxS2RmSXB3ek9leEVjbjRiSFJMR2VOaWc3bC16LXBESjZOd09tODlTNjdRY1dVWjNROU9YWDlSdEUwV3pBZ0tIX0FsU1l0ZUdNR1JJeGlBOGUwY3lkWUlpVVYzMA?oc=5",
+   "source": "Smartkarma",
+   "published": "2026-12-13T21:30+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "126443211760",
+   "title": "The Second Clock: AI and Post-Quantum Cryptography",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNkZldThjQV9DYlBhLXZtYUp6RjdxVC1LdGthTnBTWk5NMlNpUXdib1pQVkpFbXFOZHFSczh2RXJXWlN4U1dQM1FhWjJ0MDRzLWdZX3FzQTNlZWlKeFRRdFJtNEt6YkZRaVgzdU5vbjRMNkx6R2xZQW9odGphM3pyR2haeWMxejRiNVlr?oc=5",
+   "source": "Digital Reviews Network",
+   "published": "2026-12-13T21:01+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "ef39a2af639a",
+   "title": "Quantum computer: 97-qubit test of error correction",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3BJYnRZT1FMcVR4cTNwYkU1WkZzUnJXdUg4dlIzY2xmcGMySU9NcjBlaF9ZbDBjOWxLWkZnZjByeWpWcVdLY01LQmZBSVRBaXNQMTdwOFNnREVMTkR1NzdZS055bjJKR2lKS1phbG1xMkUzNzVCZ1RQLXlJX1VHeUJJcU1UQ2VoRFhRQm81YjBUanQ5QnhoVkFmU2N6OTVyc2Qtd3g0T2RNQmFTal9JTWMxMkVERW9xQjBfVmZ3?oc=5",
+   "source": "KarloBag.eu",
+   "published": "2026-12-13T20:16+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "618acb50eb0d",
+   "title": "Taichung Mayor Lu Shiow-yen reportedly plans 2028 Taiwan leadership bid",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWk1KSnNKSk13SV9zd1lVTFBWTDNkWU1pWkxfckgyRGZwNDNDYzQzQ3piclUyemdLRUFYLW5Cc19oa2w0M2FVcGk3OVExZVBnaU0tMnNINzVRWVV6c3hJUmpFVUVqQjhTNVRpZlFYbWFRTlJGVUp0M0Z6dW5JX2s4OEx3ZFEzQ214Y19JU0dsR2hta045LTd6X0tYcw?oc=5",
+   "source": "China Labour Bulletin",
+   "published": "2026-12-13T18:53+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "d11822473504",
+   "title": "AI could affect 20% of IT workforce in 3-4 years: Kurien",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeGxpaXlMWE4tUmtOM1NjUXV2d3dKbUlTSmVieUlkT1lHblBjZFUyZGdjNmFjb1NPbkQ3b1VJZTFPVURYT1dja0ZZMU0xcldoT1BBbDJIa0JFSjVTWDRCUnNSWVVrY19TUVJNZkVhX3RlVF9XMGVIOVhsVGJBbXFiY1V5Zk5hNzRyNk9nZm9TQ292TnVDMzFveU1xdjBEdVhSMng5c012OUYyWDZaNU9ESi15YWM5elVYMHBhQ2NqXzhCUG9OVjFNTXItWWZmbWd3U25GUlNNY9IB3AFBVV95cUxQZlJVdDRJSnpBM3ctOXpNd2VjNC1WdjN3S19obXZZekx0eS13R012Nkdjb3g1RDJ1YXp3aGxLOHhPTkVuM0hWSExwMFZpdXZZTTE1Q1lnQk9JWFFHR2hRd2pYVFZrejBpMldQREpHcndSYjlzUi1LSnFFZkN1WTZGNFBUU0F2UDdiQXhLQm1GWkZWWklyOXJDc1poZ0piWE5oY1JxckRTQ3FqczBudlhMaVhmRFJzR3hyb3lNQjl3Nl92YVZnOHo0M0x0YkV5cG5fcXVpeE5mSzJRejVi?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-13T18:44+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "b2bf7815d95b",
+   "title": "Forget Rigetti Computing: These 2 Quantum Stocks Offer Far Better Risk-Reward Profiles Right Now",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblpPVzVBejBHTHZTanVrYjQtenpDY21wZjBBU25FZ1lWRlIwdVpVNFQ0N0o1Z1hCNV9zYzJMLVhCMk8zeEZKUG9NTGE2Y3FsX0RiRHJHVE44bHB6NjRpZmMxdUlRNHZiRWdFd3NLcnFfZmdrUnd2cWNoVmpzRE9OdUFkX0VERmtsNlhmREZyenluZ3BZYVR3alplR2p2TzhFaThNMk5Penlkd1h0REVXY19lX0I1U0p0R1oyVWc2STZwU1JVRmxwQ1hqdmI4RlJGZ1dRQg?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-13T18:35+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "dec5ecf8dc9b",
+   "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3UybWVjbnNkQ1o3WW9tRTV5X1FyZnRQZ3hPZkRaY3MtRWtLZ0VRdW9OM1pZZnJNNWtyVWVsVTNEd0NiRFVLdGtrMkFYZFF1MzhLclpVM1hHZ0pIbDNseUxuZ0ZlLWZ6OGV2aW9jQ0Y3VjhlaXhMX3FhVFJOMEZrd1VsTGtxM0gxYzhXYWM0dGdNdEJUS0FwZ1NGajVWYWpXZUlDNHlEbi1WMFBicEtPeHhnOVNuZw?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-13T18:25+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "f504397db822",
+   "title": "US Export Rules Cover Quantum Cooling, Design Software",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YLWVLMHo0eUZTYWNTU1dabGNySzQ3M1lpMUl2N1dzRUxIbFN6ZmsybVRlcGU3V1BiRXZGaVZSNDNnVXB0YlpEVENySmNzalRmMlViell1dHdUaGE4aEkwOHVOSUQ4bWJFSmNsTUJrYkRkOU9iT0hN?oc=5",
+   "source": "Quantum Zeitgeist",
+   "published": "2026-12-13T18:01+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "84847e217778",
+   "title": "What could federal AI regulation look like?",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3BUOUNqOFgyWWM1aVdWS3FNakZCRXlIM01WbkJhV0pSNGcyWVNaQjNrTUw0Q1oxZEx2NHo0Y2NFa0F0V1dLZ0hTQXo5WVUwUG01d1RUZ3Z2ZzVReDNKUFAtakFyWUJscFFvZjRtVUVYLUJYcHJrZms3LXdMcGhLZ0JyM1h0NkxVZHZrcWJybEVkaW9MNS1GNXFR?oc=5",
+   "source": "swiowanewssource.com",
+   "published": "2026-12-13T18:00+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "1b107abdcfa8",
+   "title": "Dormant Bitcoin Wallet From 2011 Moves $28 Million as Quantum Fears Linger",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFLUhBaEcyQ3ZLUXNNWUdGczdfWl9NQ3o5YXRKSHZPZk5yS3NvWnM3eVk2M1c2OVgxMEsyWVB3YnVHR0EwaF9qYU94V1h3NUVVRDhZTHZDamVNV205WmpLSUFYdi16MHJDWEZtbVdUazhXYk9TZmc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-13T17:55+00:00",
+   "topic": "Quantum AI",
+   "snippet": ""
+  },
+  {
+   "id": "d39d58df7d95",
+   "title": "Censys ARC Flash Episode 8: AI Offensive Frameworks, Post-Quantum Crypto & the Year in Review",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EbU1uelV2c2NDOHoyUmZVNjZVdFdZWTYydXlKNTdoRHQwaGsyX01IRWRKUk5CTXFrYnFJNUxUUTlNT3hqVmpsWGxkMlI3cXdHRW53VEVCck1NMFdaRHJTcXhjTGdiWG13WC1hYVd1Zw?oc=5",
+   "source": "censys.com",
+   "published": "2026-12-13T17:52+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "8e0924cc085e",
+   "title": "Alberta needs a workforce training plan with the expansion of AI data centers",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMi1rUnB6bGJNOWJRVzJGS0hsN2tFWVlYbDlDSVo5TzhmdmNXXzdhR1Jqc0x4YU92RGhvMzVUdjJMNEF6YWw5dDlQeG84QmtQbFNaQVVYZlkzNkZKeUJBVkhiSTlheFBRV3VsdWo1MWZOUkNSRzVXX1p4ZVZ3RURkMkNDN3E5Z05sdmtNWVBZdG9HaU1mMkg1M0hMWUdwWW41M3FHTkN1RmFzU2llMHpqU1dDYXk?oc=5",
+   "source": "arabcanadanews.ca",
+   "published": "2026-12-13T16:16+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "de27ce4ba4a3",
+   "title": "Demonstrators at Key Biscayne Bridge Park protest against tech billionaires at G20 summit, urge AI regulation",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12dVFkaWpqQkJxbEdjYXppdmpOMDJUV3FaM1l6QVpoaEZlZVFGU0dzaHdFdkg4YkNLYUVJdUh0SGJ2aEdHV1FwS1FyWDdXWVp4Qldlc19Ka1pfWElxSjAtM2MtdnJ6YlZ6VzNwalQ5RUY5anhRTWFUM2p6X2lQdw?oc=5",
+   "source": "WSVN",
+   "published": "2026-12-13T16:15+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "0ad428d7db06",
+   "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQW5JNjJDWGhrWmpoWU8zQTVWWFpVRUVOUDdiWVo3bzNPVkVURVB0SkwyeFBlbHUyQUxUb0ZHOE8zZHA0Y1k3Z2p5TW5DYzM4aC1Vcm8xSVNoYW5lc0Y1VUVoRzlhLVV6Umg1VV9RelJiRjIxVks5VnE3NWdRbmloYXlkV0s3UHo4LWpRNGNGTElLaWpJd2RzUDhCdVUycGpudGRVbTNadXNxMm9vQ1pBRXQtNEZIVG9Zc08tMWFmXzN6bHBZZzVKcmV3?oc=5",
+   "source": "CoinDesk",
+   "published": "2026-12-13T16:13+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "3e73fdad7b09",
+   "title": "When will AI start improving itself recursively?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5",
+   "source": "The Economist",
+   "published": "2026-12-13T15:50+00:00",
+   "topic": "Machine learning",
+   "snippet": ""
+  },
+  {
+   "id": "c28b142a29ec",
+   "title": "Aguilar-Cardoso’s Model Links Light Structure To Quantum States",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNG1vVGpqRFBsazQ4MXp5X1B1bnFpSFJLTDhxczkzV1FvNGJSeXZxcV9GRVNybDlBYXM4cDJjbm96Y2otd3RQbUFha2JLWlNVT2RJZ3Vra1l5X3pWdUtOcGVhZ1dNTWUtSndIaDMtWEstQlRKSmFRV0RPaUdjdFZySg?oc=5",
+   "source": "Quantum Zeitgeist",
+   "published": "2026-12-13T15:47+00:00",
+   "topic": "Quantum machine learning",
+   "snippet": ""
+  },
+  {
+   "id": "de7d542d70d8",
+   "title": "European Research Council Consolidator Grants Fund Two CNRS Quantum Projects",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQXFmWk84S2U4VFZ0VmJKbzNGLTZRTWlrNUlXeHlsNV8xZTViODVDNjNNNnJiUHIxbHVySTQ1cWVHQWpoMy1vTWE2S2oyRHE1U1V5NDh2cWo3eGpjbzNLU0VXNUsxUGdHdlBwVkJMLTNTQ1Y3b2VqZGFIajZoclFzOTAxRlFROVk?oc=5",
+   "source": "Quantum Zeitgeist",
+   "published": "2026-12-13T15:47+00:00",
+   "topic": "Quantum machine learning",
+   "snippet": ""
+  },
+  {
+   "id": "0431cc23da68",
+   "title": "Allen Institute for Artificial Intelligence (Ai2) Research Internship 2027: Paid Open AI Research Opportunity in the USA",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydm8wMmlkX0tPak9FZFdodWU4QUlaWXRFRDhVSURWOUYxT1dYMkl5Tk1Jb1ZkX1BidFNRMzgxMGhFVkdwNUkwdEk1WThQV25wSDExTEs5Z2VqYXR4NjgwbzU1Y01lLWM?oc=5",
+   "source": "Global South Opportunities",
+   "published": "2026-12-13T15:31+00:00",
+   "topic": "Machine learning",
+   "snippet": ""
+  },
+  {
+   "id": "9f03045fc3e3",
+   "title": "Bitcoin Retests $50,000 as Weekly ETF Flows Turn Positive for First Time in Six Weeks",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa2VKR1NUcElVV296bGRPWnRtekRzdUR1aWNBeUg2QXc4U0U2RXFYWGIzSm1JX1lhbFViQ21yeVFxRG8ySm5mci0yNURQVVRXRTU1N0JyNGhXazh5WTR5VEhlR2tLSU1KYUZseldud194dTRwMVdfNEw3bWQ3NFdLT1VPanRkLXNMTWNwcVJOWUJSc1hPNnQ0d0Jlc0Z6WEJrdXZqQnFneU1wMDhDSGdlaTRYem16bk1DVF9rcmtXbnh6SFF0WFlUS0wzQy16enV3NDFiZVRrQmVrOXNUWllZNg?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-13T15:25+00:00",
+   "topic": "Quantum AI",
+   "snippet": ""
+  },
+  {
+   "id": "80e02963083f",
+   "title": "Microchip Technology (MCHP) Accelerates Post Quantum Cryptography Adoption",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcUQySHloR0F4bXBaaFZBYWtDVEE4clVrdGtHTDM0Y1kzYlpJREJCZ2hXa2hIUjVMRmZpb1hlbEt6a3pYQUtZd0ZWM0p5NEtaTWpqemx4S3JjSWpaZkNGMXpZNUlZc1lZbThqVHV4cUlaOHgzOWxOaDFmNkZUZW5vOE9oTmRTR2lKUzg3YzBWSk9oaGdtNzdJRHdnS2xyUFdtTXZMdkRENEhaNVE?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-13T15:10+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "f80f4238f627",
+   "title": "XRP Ledger Post-Quantum Work Targets Three Layers, Ripple Says",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQzFJWURaQzNLU0NvY3VHWEcxZzVVa1VxNG1vdGRMMzVYYVJpX3Eyc0lWQVY1NENlZUNBQ2JRdVNOcy1PUDR5Znp0b0g3ZG1jV1BuVm9ndkU5My1KNlVRVWlxOVI5Xy1saG05Vm5jcnJHRmhIbEY2cjIydGZydkVlX1JFRzI0aTYwcVRsV0JsRk43Zw?oc=5",
+   "source": "PrimeXBT",
+   "published": "2026-12-13T15:02+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "88b8202dc609",
+   "title": "US Tightens Export Controls on Quantum Computing Technology",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTU1lcy10MWxab3RRM3NXT2pHTi0wcjFpNnJNbkc1WUszU1F1MnJEaFNSaEF5VnVhUWNaTmhDRHZIOUxkcmwyVXFNRi1sQld5RXZ0bEdaNHA3MU5WZUdjWUwtbEVmczQySGlIRW9wZU51dnhiSjJhVllmbVlEZ3F1ZmVZUDNGX0o4S281VlBGZmMzamdiS1g4SE9EY0hQZndQM1VNM0NkeDJOY2NXRXEtaHNTUk9reFByVk1Qa1F3?oc=5",
+   "source": "KarloBag.eu",
+   "published": "2026-12-13T14:15+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "5a62a69b8da6",
+   "title": "XRP Ledger Post-Quantum Upgrade: Three Areas Ripple Is Working to Protect",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUF9TMG9ZeUpFSEN1bWlLdkJQYzRKQVJrNERHRmNYY1pRZGlaQ2Zyc2xXSUI1MlJ0eXh2VVBPMXNva3NrVXByckt4VHFVeE9scEh6SHFvcUl6UGlpcHdZMEYtaHRXS0RtMS1va1Z3R09odXBtU1NCMWdUdmlnSXU1VzF0eGRGWlJmYi1FNExNNjhxcFRGdXNUT0RWYVhDMU9LY0NXZ1JYYXNwam9iSUV2YmY0VmZjcGxGbVpYNzVVV0wzUDlPbGs4RTZ3?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-13T14:10+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "b8109c3c2f4c",
+   "title": "Tesla Grok on Intel Model 3 and Model Y: Update 2026.44.25",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGZzbnJGQ19tMmY5Vi1hU0pXQnNTdm1ZeFpvYnp4SlhETVhTamNpQ0NVY3VnWkc3QlBSU0tMNW5IQlBFS3ZPN3RHRUx1eFhSb1FoMzNPazBYWjBmaUdoclcyc1drUnRhSkdLS1Bpcjk5X2V0TmhhcTBLUnJ1RHRvUFRWcmlwSmpITmJLYURjVnM?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-13T14:06+00:00",
+   "topic": "Machine learning",
+   "snippet": ""
+  },
+  {
+   "id": "ad64185a5a65",
+   "title": "Arnold Gordon-Bray: Who’s afraid of artificial intelligence?",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR2RCUzJPMktQb1R0M3RLWW9XMGZsc20xUVA4UG9GQ1luUEljNng2T3RVaDV2SVBiSGdmcU5WVzMyOHgxVmpYeGhYSzhPb2liMzZCNVAta3lxNlJfWVpRUkJYS1lwbWgzT0dLYmZPVVNJYXlMRGU2OW5SME9maEVXYm9zX0Jmbm9wT3c3QXptLWFFenVPazlBMzZkVGtQelkzZ3NUTFZXRDFZQlp6NHl2MnFGV256MzJVdFJBV2dyVk9BTGZWeGViaFlSOFQ3ZjYycTBGdVV5dWJFRjlNTWMtejFOTl8wTUlSUlpKV29FM1RnZDN4QmtleG8zN2RhVTFXVWc?oc=5",
+   "source": "Rocky Mount Telegram",
+   "published": "2026-12-13T12:45+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "211365dd9f97",
+   "title": "Ethereum Targets Post-Quantum Security by Q1. Why Arca’s David Nage Says Speed Matters",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTJKMzQyNTk0SU1ySUVhei1rbWlvZVhkLXlFQ21PVDV1aFVCRmR4UHdDUWlHZi1JeVZPZE5HbTRsQk5uX2NYQThlRUlGVndDVnRhYTZLSGpHbWcwQ2FNbWJhdWlDY3pWZDJuLUdpSHR4YzVRZlhkNHQ5VWRLSVE5WnU3a3ZybE9KXzlNMHRn?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-13T12:00+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "49c3829a8dfb",
+   "title": "IBM’s $30B Quantum Revenue Ambition Wins Wall Street Support, Citi Raises Price Target",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQkkxVktJU05ZUXVySEgxczFvVlBWbjVqQ0RUaTBzeHNGNW9SNHA5b1VHY0QzMFc0T0JRd1FTMEZtMWNtckdReFplYkZHdHQ5X1VBN1BoVmtWX1RYVGhlOXE1ZVhEX0JTOXkxU3NXcUJpcTQ4ZkgyNFY4c3RRLU14djdaWDJTRUpzLW5mZ21RbmZ5eU9VUnQ0eTF4YXg0UXVpSTBvTkFuazZDMG42eDNvNnFWcThOTEZNN3ZXeGZNVjhMNURLSXBGXzMxUFZrWTlnclFnQUUyd1VmR1RjRWpLTEE0ZzYtbnM1QUdJVWhIZFZtcElHalRaZ3cwcnF4SUhxRjFWeHlhaw?oc=5",
+   "source": "Stocktwits",
+   "published": "2026-12-13T11:43+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "fbfe368ecb3f",
+   "title": "Binance Founder CZ Speeds Up BNB Chain’s Post-Quantum Transition",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYUV1dU1fTmRLdG9qc29NaElaSnN3SUw0UTBCRmc3U3pFTVhzaDQyRS1RbTV1XzRwblRXdmlrbVI1Q2pteDJrUkNQZGVfUE5HdkU4WUNjOWJ6eF9tRm1rTk94bkRFX2otLVl0T2VaRFMwUTk0Sjc2QWVybzBEeHlXSzdNV3hXeVctUm5IRGgxMlhlaGNxcmlIUzlkQQ?oc=5",
+   "source": "Cointribune",
+   "published": "2026-12-13T11:35+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "26a54d2f4850",
+   "title": "AI Remains Far From Providing Autonomous Enterprise Defense",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hU2lpZjd6U1hkUWxPa24zREJQeU5VT1AxRmZEMUFFNDFHLXdCbGhaMFlGQWN3YmNMTzFwQm9kRXRVYndQS3J3RFE0c1Y0MzBnLVVKVGh2ZHk?oc=5",
+   "source": "Israel Defense",
+   "published": "2026-12-13T11:00+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
+   "id": "2232668441dd",
+   "title": "Post-Quantum Encryption Is Now Urgent: 3 Quantum Computing Stocks to Buy for 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORldJc1FScEdidll0Nko4NUF6RGpuNXpHY3ZaOHRKODhzNmhoWmJzMmpXcE5UUFBpSDJKeldoQ2NRb0k5Xzd0ZWg0b3RHMnFKU3Y2dGgtWkc2elFmT2pTU1RUSTZZVlFyejZoMTNlWDhMOHo3SF9kaDZ3S1JObUNBZVc4ZW13ckJXSkh5TFJ2Y1JhOGFGMmYwZXcxUlJReDNjUXNENmR0aEtnUWpOWTk4YjBiNDdneXN3NjNlMUhqQno?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-13T10:45+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "637cacdb944d",
+   "title": "Embedding Small Codes Cuts Error Rates In QLDPC Quantum Computing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ORDVaSzBKb0hicnJLdVFmaUliVXdadTFxcVFyYjJlWTBwSHZhLTdpUmJJamlDdkkwdHpuREZZME4wVmZfR0plYXFWUXVzUThIVURwRFdjUlBlN2lZLWxrSFR2M3ltSU1Ud201MXpfRUlfMGppUGhSTTV3?oc=5",
+   "source": "Quantum Zeitgeist",
+   "published": "2026-12-13T10:42+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "4f5b6de68fdc",
+   "title": "The Project TINTO Eyes Quantum Scalable Infrared Photonics On Silicon",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qR3dXQVU1U1NRdFBxQTVXd0JTYjNvdFhaNHpiWUlWY2Q3YzlsTnAtcVlYRHIzanFfU1hvWXB2S3hmMHJQWWg1SFo3amNNVkZxTVhnalBCNE53YjlMNkUtNC0tOVZCZnpnVVZaT3ZjbHRicnFyX0ZGVw?oc=5",
+   "source": "Quantum Zeitgeist",
+   "published": "2026-12-13T10:32+00:00",
+   "topic": "Quantum machine learning",
+   "snippet": ""
+  },
+  {
+   "id": "c62a195b8f36",
+   "title": "Quantum Sundays |95⟩ Healthcare Providers and Payors — Quantum Computing Across the Economics and…",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYjA1UlFLQzN2RXcweGZlRnFwdHhCeDFxYy05ZTdnaDl0Z2w1S2pmanRhZExwbGJJaDRFXzZ2R1gtU1czekFlYjRvVkdPNHkxN2s4VEtrejlKSUo0aHpVUTNsVUlLeEdpY3NMdUEwWU5MRVA0YU80WG00Qm94bW1FZ2NjUU5fcHFTanVCb3JEbmxMUVNlbzZIQ2RyY2FZQklSRFBGc0dUcXlJTm1YOVl1VU9salplVFVmNGhKZ2t4Tm5jQmVnUFJMM1dwc2xFU0dFblhmLQ?oc=5",
+   "source": "Medium",
+   "published": "2026-12-13T10:11+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "075aa2b103c7",
+   "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+   "source": "www.stonex.com",
+   "published": "2026-12-13T09:42+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "2315124297fd",
+   "title": "Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0c1VzN4enBCWlJzcXBFWjRfRXZoeDlCQ1czM3c2QUlKM3luMm1uRkpsTERFc2JvWUFoM0RybVBKNWtHU0hxVHRDeHBfaFlIcHdUaVg3eDFaMl82R3kyWXZramU3aE1KdHNvV29WdnpaRTBkaDlwM0VEeUpsUWJqQ05BRjB6czNCNjMzTGdMcjdqUTZCQWEyN3FBTGl1WUpiY3dyZy1CMXoybG96OUh3ZFJDSFo4aHhvMWJPSGl1bEdiQms3RkHSAcYBQVVfeXFMT1VPS0FXVDAtRFN0TDVrUk8wMG9OdUo4S2c4VFNxZ1JDcWFGVUNnMXBQdXBnZ3RDRFlMMENLVkliamJmR3JsR09fQm00WVRxaTdUNzEyVVNCWXdwTXIyMVR6c3NIMEE0MTRxZi15eDEtdzBBcmJsOUtVVjA2TFBiYmFwQnUtdE54T3R6c2phcjdkdHkwWXN6SzVJM0J5RzVjWFZoa0c5WnZYQlNFUS1WbnNENTBVaGcxZ0RaUlR4ZlR5WDZmNlpB?oc=5",
+   "source": "South China Morning Post",
+   "published": "2026-12-13T08:08+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "9ac652abc6fb",
+   "title": "Post-quantum cryptography: India starts bank security rollout",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaGhSZ1g0ejFCQ1BjNEdWMFBWQnl0eUVHeEhVYUhuV3R1Yk9LQU5IT1pfTmRaUlZmclJZYkxSckd6blIybmxBNVlWeUVvcWpnQXYyM3Qwcml3SEdBdGFlaUloV2Nyc2NBR3d5VkxEYzNtMlVENTRnTEhhRXNTczdEUXNR?oc=5",
+   "source": "YourStory.com",
+   "published": "2026-12-13T07:14+00:00",
+   "topic": "Quantum security",
+   "snippet": ""
+  },
   {
    "id": "56b63c58b235",
    "title": "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initiatives and Five Strategic Pillars",
@@ -8,6 +467,24 @@
    "source": "Quantum Computing Report",
    "published": "2026-12-13T06:39+00:00",
    "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "95e9ae647a57",
+   "title": "Researchers Reproduce Google’s 65-Qubit Quantum Echoes Benchmark on a Standard CPU Using Coherent-Core Simulation",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSWpWVFEyRlFTTklGY3hrTGltY1JCTGFrYjJhbkhGWVQ1X3liaUdJVWRTV2RIQ1Q4aXM5SmNmcWFsRnNUS3FXQklXcVJpSUNqaUdGNjB1SUM2c2VJNGh1UzVuUzhhVVZwR1FleTFxUWtlM3VlaTJNVWxnLTVwdFdMdkY3RDJlLUo0bE91czRVWHhRdEgwYkwxRWxaSDFMZUFRWlVsM21SWmJwUWROcVg0ODdLc3Y3WFFGN1E3bW9Na1o3eE13NEQ4SXNHN1RYTjMxV1BqeTZwZHNsWEk2RXdkeFVn0gHnAUFVX3lxTFBJVmwyc0pyVzRpMGdaRkVIcnBZU2lUanlQTWxCVTVjZUQ0azJrMEM3QXNRYzBhY3RUUE9YM1RCZ01PbGVkRWFveTRxUjlMMGZIbTNjeFZja0lZbDI2dnNKWmx0X3U0UEpzQmFoMk5TRE45TVFWNDJYanNHa01UNmtQRDlJUGJjQXZFLTBQcE9sTk0td0hTMmxKVmdYWVhEZEJtODRmUWdIVGhuLWEzYW5Lb25CWG9COUZZNktEbG56SWNGSGlua2pueXJpOGxYRGtJY0QtUXdrOTdJM3J6OHlSaDRhZFpGYw?oc=5",
+   "source": "Quantum Computing Report",
+   "published": "2026-12-13T06:39+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "c2024665261c",
+   "title": "BlueCloud - Snowflake Data and AI Consulting",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5TNVM5WnE4Q2JKampDN0NlQklzaHZwbU5yWmpMcHVhN01aUjdvRHMycEViTGF1NGUyazJha2x2dFVyZzg?oc=5",
+   "source": "yespress.io",
+   "published": "2026-12-13T05:44+00:00",
+   "topic": "Machine learning",
    "snippet": ""
   },
   {
@@ -25,16 +502,16 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnEzTS1iMUhvVGlscm1qZEoxUzBkdTZSU21XTmZkMW01eUI5ZkN0RVBrekFVTUlob29rUGpxUEczZUtGNkRyQXlhSVVGWnlKTHZLTVJMRnVVbTVXSndqbnpSajNsLTBzWXdJdzFsVmZhMWdtWW51ci1OdmdZbWI4aWFRYVo3RUxnRXpPd08wdG5lQTBZMnVCSHFOMVZuUEt6QUs4Z1Z5SjN0QWlQ?oc=5",
    "source": "Cyprus Mail",
    "published": "2026-12-13T05:00+00:00",
-   "topic": "Quantum computing",
+   "topic": "Quantum AI",
    "snippet": ""
   },
   {
-   "id": "49fe89dd2e62",
-   "title": "The Post-Quantum Push Runs Into Enterprise Reality",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmVJeHotRDhwU3o4cFBTLVczRS0xM0ZOcGRDdjlZTGExZklXTXhSM2VoM29FWmhYSUx0U1JOeVFubVRyQ2lVek1idmc4UFdPbWdlUG1BNWxYUEpCY3BvTlVBbTVyODZJdTctdExUTDhNNkp6ekUxSEdNeTF3ZHNlRFkzWVBNTVNqdkJ4QlZDYXI?oc=5",
-   "source": "BankInfoSecurity",
-   "published": "2026-12-13T04:59+00:00",
-   "topic": "Quantum security",
+   "id": "569f4b031274",
+   "title": "AI Found Quasars That Shone When the Universe Was Just 3.2 Billion Years Old",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1dLcy16bXZFNjk5dHVpLVY1UXZSbEdfd2l1dFJwYXdRWVFjWk9rbG9oYWdGSnVKRVlJUG1vTi1PRDVFYTRDaFprN3hsU05HNm5uTE9WcVlkWEZaUG5xcEsxRFJheTd2N1JaS2h5M0dDYTc2Nmd0V281ellRNmkzLTJnTW5TT1NhUXdiZHdMYzlYWTkxRE1MWTVvbzdJZ05sY25KTWpPU0xUb0tEdGwzYTFlUVduMEE?oc=5",
+   "source": "Around Prague",
+   "published": "2026-12-13T04:49+00:00",
+   "topic": "Machine learning",
    "snippet": ""
   },
   {
@@ -44,6 +521,15 @@
    "source": "Crypto Briefing",
    "published": "2026-12-13T04:48+00:00",
    "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "e35ff122041b",
+   "title": "Exploratory model discriminates FAST score-defined non-low-risk status in MASLD",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSFF2c0FZOFhoR3NrUWNhaDhRU1k0WHBvd3FQLUlRdWUyeGxLZDFSS00tUWkweVZwN0JySXkzVG15UkM3U0t5VVFnNTMwNFdIcmJ4b3B6dWpOT3BwMEtwNTNXX3JVZUtabEtUdUo2MW1yZDhNRkdQbjlTSUt2dkVsUXFvU0xtN3BxS3BTY1AydzFwYVF1S3RTamVxdWpBRVMyY3RYWDg3Yw?oc=5",
+   "source": "Bioengineer.org",
+   "published": "2026-12-13T04:03+00:00",
+   "topic": "Machine learning",
    "snippet": ""
   },
   {
@@ -87,7 +573,7 @@
    "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaEpBdEtrNXVTNXU3LVRyYmJ5c3ZNN3FlTEltNzZ5TDlFMWxHa05aUjhRWjB2dmx4US0ybGpIT2JqMjVfWmJKanhYTTJ2UDRhVlpvVTdRcjc4N3lzcE54LXNHam9UQWhBZUROX2lGVUtBazM4MEJ2TzkzMURxSjQ0VnlINF9JUU4tSGpYc293UVZBcjhPc0hyYlpLQXR1MU1vQUN6djN4WC1hc1RCbjJWTjFCRjFPdE9UWlBNYU1iT2ZEOC0zWnAxWWdMZTJyaWpWTVk0R2J2VDhad3dlZm9Z0gHkAUFVX3lxTE5zWjg4QmNqZzY3YmdaLVhlSEp5NmY3VzV6UGVLQ3VMcXdWQWFUeVd4VTFrc1VYbDRKWndsSVNZNVlaVVRzUGhoc2NOY0pOcG5fUE9HNUNYZkFWQmVhQTZkNEktalNfQ0R5WDM3MHh6LXZrbVlRRWYzNVVDOVplQ2FRSjhXZnRtNTNkZHNBcXBQR1VFOXVlaDJHX2hodzBNNmdtRkY2RzN1WUNZaE5FWXNYZ3ZzT20wTTZNSXZVbFB1Z3k5M0dCUmx6c0ViQ2xuZzc2ck5fcHFYcWY2TFBuY1pVSnpqcw?oc=5",
    "source": "Quantum Computing Report",
-   "published": "2026-12-13T03:03+00:00",
+   "published": "2026-12-13T03:27+00:00",
    "topic": "Quantum computing",
    "snippet": ""
   },
@@ -96,7 +582,7 @@
    "title": "Classiq and Inserimex Partner With Vietnam Government and Academic Institutions on National Quantum Program",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFJmZ2ZHRE92ZUlBQmZNOUhJRHpLMW12ajNERGxrc19LUU1jazRkc01FZC1PY1Z4aHdjZmV3MXhkQktmakVEYnVPTDZNcGVtR3N4UEtoOHk3Z2Z3dXBTcGFzbThFNjk1OERRdTBBQ29xbE1SMU9oczhGTDZGVWhQSnVucXZfSm9mQmhwM3RJd2ZVYkNGZlNGdTYwQXNhY19salcyZmV6WkJMZ1RHa1V1RUVnUllTQUhSSWNncGw5bldiSVZCZTBva3VrblQwdUZuNm5fcTlBUHNQbDjSAeABQVVfeXFMTzFsRHNMMFU0WExFN29ISmFYUGQxQy12LTJ6cExBbW1kbFI0dl9YZmM2TVo0eFpGcm1CUXhJeTZVRG13dlVCd3NNQ1BaZFVoV0RlcHRBRWt3SGdXTTZGaU51ZG15Ul9fQ1JaQ2t6TGU4ZFcyT2xicXViVE1Dal9MRzFhQWotcDBDaHF2QlJETjZzN2YwNjdMMzV5THhicHkwcHA0d05mYm84Tzhsckk3aW9sajFKdElCUzdoYnlET09UNFJpazNKeThVOWN3R2Z5aWY2bzI1S3pWLVM5YnJCTlg?oc=5",
    "source": "Quantum Computing Report",
-   "published": "2026-12-13T02:48+00:00",
+   "published": "2026-12-13T02:57+00:00",
    "topic": "Quantum computing",
    "snippet": ""
   },
@@ -191,6 +677,15 @@
    "snippet": ""
   },
   {
+   "id": "dccc64ce792f",
+   "title": "MIT to Host a Google Quantum Computer Under Paid Deal",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNkhERk0xRzNqSjFEcUtncDNHMGxxSGpMWEJTMFBxRWtpLW5xQXA3NkVjbWxoY2haeEloaGtsUGtUWkJvTVZwYXBfWE4za3pZLTZVcHFneFBCVlAwRG4tUjQxUHBrd2E1c1dscHdOQndsMjVPaVd4U18yMmFvb0VOU2d1MTRWeFd0d2FNZnQzLTJpMFFyXzRCVGNIQQ?oc=5",
+   "source": "The Defiant",
+   "published": "2026-12-12T23:39+00:00",
+   "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
    "id": "33ffb3fdd2dd",
    "title": "Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Quantum Processors",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ2pwRmxpNlVOd0RoaV9Sb3ktSENXc2RxTmZPdGZNZFRQWFk2UjdySFVYUWxpc21XTUx4MjlpM1BRTHYxaGhoZWN6LXVZcFR0OW5JUXJLOEF0M0dKNDBZeFNpNHloYjVZZTU3X25RYi01RUJqU0ZHRm04VXhBc2JCekpNM2U1OGlpd0ZFSTNWS2Z1VTZNNkFGTW5PU1FoMHV1aHlQZnY3TkJrTDNkV2dUdnQyb1VMUTJ6VV9WNGxnQXo0azcxS041czVTN3B6UkZj0gHWAUFVX3lxTFBTV04tQWNpdE1ya3l1MkdKWTU1Wlpaem55WjhxMWkybVVlTlZ2T2l0NGVidzl3YU12WWI5Q3MxcTlzZ2FKbDZaQkdOaHVhWjNUQURlWVBxSTdNekdpeERNSTZOelRWRWNGeXV3Q0xkM1JEdHQwNG1tdmpVVnNKaDVXV1FZb29mWlROUHNxYV9SVUY2MHpRQ2tFVU9Xc0lqWmJSMk5GakMtdWNpcUxLRXlyRjFVcmhqZnc1VjFtYTFaR1BIZDFfM1kteWFGLTc5MEtCQm9hOWc?oc=5",
@@ -254,6 +749,15 @@
    "snippet": ""
   },
   {
+   "id": "29a69e646518",
+   "title": "Survey Analysis Finds XGBoost Classified Ethiopian Vaccination Records with 0.891 AUROC",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHBUR3Z1LUpnOHpiNkUybDE1RXhYQ0d6YkplalMzTkNpT0NWRVU4eV9JUWJNWExPMVRyLWNEQ3p5VkxpOXh5ZWJVUHVudFROSDhpZ1FHLUZGWTNWcGdsTjNQTGxaMXBOQnp0N0xuOC16aHllbTRQSXctZW9DdnpNeUJDdGRDOXRaUnFxNDhsd0lVSzBxTEZiUng4Tm1vcklXUl9jX2hCODhQS1kyWHBpTnRB?oc=5",
+   "source": "Bioengineer.org",
+   "published": "2026-12-12T19:53+00:00",
+   "topic": "Machine learning",
+   "snippet": ""
+  },
+  {
    "id": "61c813c18dfb",
    "title": "Coinbase Moves to Post-Quantum Secure Bitcoin",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNE1qeHZNWUJ3NUtDdkRINlVqcVU4NlFNVWZFeFlwZEh4dkJBYWY1VzlGbHFHbnZ0bDFSUXNYZEN6QkFjaUVxd2lzSkhyRVdNdzZrRm9ZcjNtR01odE5BdUJDNGJqOWw4UGlsRGZxc0dIQ3hVTWFHSUs2OWJKaUlWOEh0VlRadlFYSV9xVVlzNjMxUQ?oc=5",
@@ -281,12 +785,39 @@
    "snippet": ""
   },
   {
+   "id": "4cf5a5c7f552",
+   "title": "JWB marks 80 years as a former student reflects on its legacy",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTF9XTE5kVFVTSU9XbC1DelVtSnkxVnk5YjEta0Qxcmw4aUpidG9FekdzcUQwMTN4UlhUV1NaVGE5MDhoamwwSzVZbzljRW9BZnM0a1E5OVp6ZlFiT3NRdzU2QUdHNHB3Z1JMcXFFZGVfQWZBNDl3RF9sbTI1aFB5VUR6T1k0WXNEanRpaEV5cGRhYUE?oc=5",
+   "source": "St Pete Catalyst",
+   "published": "2026-12-12T18:07+00:00",
+   "topic": "Quantum AI",
+   "snippet": ""
+  },
+  {
    "id": "3d1766fdd532",
    "title": "Coinbase plans post-quantum upgrade for Bitcoin cold wallets by January 19",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhzckRrYkJmMmpzZnVhTGhYQWpmWnNMUklrc25uQVpkVjVjaEZ0QzhwTERQSHpYYmV6SUtCQm1JbTFMajd0Skp4c1piZXZPSnZndlhaNTFDdGxyeEJwdVpINUxpeGpjWDRTU1lRU1NNZV9iRDI5YkFjQkh2bEdZaTFIMEhIeHBJTzhNQWp4b0xWQ09adjZGNl81V0V5bDFwYjl5Ug?oc=5",
    "source": "Crypto Briefing",
    "published": "2026-12-12T17:55+00:00",
    "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "e3638284d056",
+   "title": "AI Policies Lag Behind Use in National Genomics Initiatives",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEIyTTVqTTA2eHJFd2VMc2RXRHhhRjlyU0EtdVJiTVZhaUY5UFBxaUEtamRGbHBVcXJ5QUxSSGg1ejJnc3pGNDFWdUdKZ2xJcS1yOWNFMWVZZWt1TzR4VWMzU0hvX1NNcFN5THZ6LVNWb3QyMFRLOEM2dkxmSncxMEdCdVpJYnBFLVhmQw?oc=5",
+   "source": "Bioengineer.org",
+   "published": "2026-12-12T17:53+00:00",
+   "topic": "Machine learning",
+   "snippet": ""
+  },
+  {
+   "id": "d0ae7c5aeb90",
+   "title": "Latest AI Models Alert: Build It in 12 Steps, 70 Min",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WbXF0cDFtdnlTZ2o2NlMycmZZWnJxeE9jN3h2QVJUdkZEeWR5eFB4aDlTMlRlT3lGeTZ1dUdCNmdvSHNCbVVJMFJiLW90cEpmZnRlYnFfekNIQkZiaXd5ekxfVl9vSUpUZFVvYmM2dVVqN1RKZEE?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-12T17:50+00:00",
+   "topic": "Machine learning",
    "snippet": ""
   },
   {
@@ -304,7 +835,7 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd0ppaEdENWFQbmlRLVFNbklDOFRjZDlEY184SEdCTnh3RDJ5dVpzc0JhS2FCbmJSVG5EYWxleE9sWjl6Y01oMDloQ3FISnlienh5SkN6cmFwemxobm5XLVdLQVpWSG50NnZIYzNqZDc0bG9pQkFwTlVLdzcxM2Z2bWJ3?oc=5",
    "source": "Quantum Zeitgeist",
    "published": "2026-12-12T17:39+00:00",
-   "topic": "Quantum security",
+   "topic": "Quantum machine learning",
    "snippet": ""
   },
   {
@@ -353,6 +884,15 @@
    "snippet": ""
   },
   {
+   "id": "94b103722274",
+   "title": "New Framework Maps Quantum Reservoir Capabilities To Covariance",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWRZVXdmUkt2ZUttRUpNT3JMN3JNNWVtUWp2NHpteWNWRG9UMWVwSVNlZEJjMmU3ckQ3b2pnQ21UOTl1S0kxTXVXSXphN0V5R0ZVR3B2Nk13MkJldWU2YlAtRnMtWC1WbzBxSEhXemlzeEpwSWkxU3JpS3dTY3VzblFrQ0NiRXViakE?oc=5",
+   "source": "Quantum Zeitgeist",
+   "published": "2026-12-12T15:52+00:00",
+   "topic": "Quantum machine learning",
+   "snippet": ""
+  },
+  {
    "id": "c2419e59793a",
    "title": "Zcash Activates NU8 on Testnet, Turns on Bonsai Post-Quantum Signatures",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORWJuUk0xUDRlOHlqLV9BdnY2WjJUaVlaUjJBTXRROVBpTzRzWTFiQjVKbm9YRVFCUy0zSElyUjlseVRwdkVpX3RPLV9CTVVoaXVsc2xhZGtyd2REb1hzNTUzR2J3YUMwb0dYVFFzWklyN25iY2lOdnc3WnY3QW1TWmhmZTlkd3VtMDdqVkdiMDc?oc=5",
@@ -377,6 +917,15 @@
    "source": "TradingView",
    "published": "2026-12-12T15:04+00:00",
    "topic": "Quantum security",
+   "snippet": ""
+  },
+  {
+   "id": "e107d15a9bb7",
+   "title": "Google: Quantum Could Crack Bitcoin Key in 21s",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSEFEbkl4Ykh6LXNMdTdiUTd2Z01LSmFxT09fQnpCel9RZGt2Mk41YS1FVjViRFNyOVRpYVVPT2x1OHhCRHhJTkcwWnR4S0JwenE1dlY0NWdUblRhSEJZOThwUXpDV2I5dE1yZkQ5VmU1UDNaYmY0TXZZeTQ3NkRnWVJOem5YVDFEQnhSWjBud1BLQQ?oc=5",
+   "source": "Briefs Finance",
+   "published": "2026-12-12T15:00+00:00",
+   "topic": "Quantum AI",
    "snippet": ""
   },
   {
@@ -497,6 +1046,15 @@
    "snippet": ""
   },
   {
+   "id": "7d2816ec0178",
+   "title": "Bitcoin is down 47% year to date as AI and quantum encryption worries weigh on investors",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XVmdlV1ZxSWVRRFlSemFWNGJmMjZoeEFlMjlld3dILXBGaUdIOVZLUlRRYzJxWEZtMVNrMHNDcWxtSHlEc2QyZ0MyNHJzNnNMeVpLV092NXhuQ1BVV1JWWE4zeTY3QU9aYlhILUJOQlZTOWtLWjdN?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-12T12:52+00:00",
+   "topic": "Quantum AI",
+   "snippet": ""
+  },
+  {
    "id": "c3aee6868c15",
    "title": "Google signs first commercial on-premises quantum computing deal with MIT",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2VmUDEtemdHUHRLcHJiLXNiOE9WV2t4SHRtY1hPYmdlLVVyMjJ4Qm8xcXpheGk3ZkF0WGVtRjFTd1VDV0NuTkNlaWpJdjdYUWVVQUhQYUo1TWRNeWp5dk4tenMyc3BVeU5IbmwxQ3ptWFNfeXJvZWFqMkRYVjEtSkpsN3JQRU90R0VpbEtNanpBTkJyc1JsMldqTUQ5VXpyQzQ5OEhR?oc=5",
@@ -533,12 +1091,12 @@
    "snippet": ""
   },
   {
-   "id": "075aa2b103c7",
-   "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
-   "source": "www.stonex.com",
-   "published": "2026-12-12T12:01+00:00",
-   "topic": "Quantum computing",
+   "id": "324179a0cd46",
+   "title": "OpenAI Unveils GPT-6.3 Astra As AI Competition With Anthropic Intensifies",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWVBfRHpBNlRIV0JTMUVvN3M2SkE3QVcxeTNTSWE5eHRpQ24tTV8tSmY0TEhyRzZzZ2hNNU1hN3FQWWtYTWZ1VGlGTGpudHpvbHh3aHdrR3NZWUFNMzJGMXQtUzdTSmViZGRaYlViV3k0RzFJOWxqMWNLQ2hnS0FTRVJvMmY0S2taUjYxbTBLM09yaDhOT09NdjU4dmFzbXBxUTd3djFnMHFMaGphS1ZHNWFqZjZWRFhuQzlpc2N2X2NPSlJzbHd4MUFFeXlFTWZOTHpRLVR5SUpwVXpnZWFhOWdSMXR4Nzc1SFU2V0pUemxKeE5FM3c?oc=5",
+   "source": "Forbes Middle East",
+   "published": "2026-12-12T11:38+00:00",
+   "topic": "Machine learning",
    "snippet": ""
   },
   {
@@ -548,6 +1106,24 @@
    "source": "CASRAI",
    "published": "2026-12-12T11:15+00:00",
    "topic": "Machine learning",
+   "snippet": ""
+  },
+  {
+   "id": "eda78c457c3d",
+   "title": "DistilBERT Tops SMS Spam Tests, With Higher Computing and Carbon Costs",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQTJ2WkV3VUw0RHVwbkJWVUVGZE53UnZuTzNQM2huRlZjMkJvUTZicjF1akJPSFhpZS1sNzdlMnhPc1QyVUItSzNfemZNMTlCdUpDREpzQlNGeUxvVUp6X2Z0NUFQU3dPczhLQ0FuVGpjUk9mVGcxbDN1UGdLVjdMcmdiVlFQOG5rZ3g3WWt2SUdnc1VjYUFpbFhR?oc=5",
+   "source": "Bioengineer.org",
+   "published": "2026-12-12T11:09+00:00",
+   "topic": "Machine learning",
+   "snippet": ""
+  },
+  {
+   "id": "d203189e79bc",
+   "title": "Google Researchers: 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUnNkOF9Rc2szUUxiWHc5VDZzUE9OQWdJdWwwSE0xaFVvZHpYS2VlM0U4TWxONVBIUE10c0Flc0cyNGVER3h1SzhPY19NSmN4dVljZGt6VXBYZER2T21tRWZCNENIRlIxX0xBY3k3SDlVM3VHdWNEeGVPV2hqemx4enJMQXlKV3N4ZV9tb2FUYXRXQQ?oc=5",
+   "source": "Briefs Finance",
+   "published": "2026-12-12T11:00+00:00",
+   "topic": "Quantum AI",
    "snippet": ""
   },
   {
@@ -614,12 +1190,30 @@
    "snippet": ""
   },
   {
+   "id": "c1e746d457be",
+   "title": "Knowles Wins European Research Council Grant To Tune Quantum System Dimensions",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwWWhyMjRUZ0ZKTE56ZW1xT2ctQkVRUVVtVEQ3eVFYeGhuS3dYREhWNXBuaEZoelh2TWlxSjhSc3NTSG9Vd3JFLUFBSVVkTVFhRGZvUDNqejVCeHRqalRYbHhhREVXSG9JbEJyTFZwM1J0RmxwQThnOUVqUzQ?oc=5",
+   "source": "Quantum Zeitgeist",
+   "published": "2026-12-12T09:32+00:00",
+   "topic": "Quantum machine learning",
+   "snippet": ""
+  },
+  {
    "id": "f1f79888859a",
    "title": "Accelerating Transition to Post Quantum Cryptography",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JQ1lFeEkxSjdlYnNmZElsWTVxMXFPa3IyYzczNzVxaTVYSTdab21XTXN4MVdLTVVTT1NEUjBKaFBZNXk0c09KX2JMZ1NxcVdCZHhPZmxWZmxKaGhXSHpoUjQza3k5Ty1CMWlvcExrbjFTekl5U2pB?oc=5",
    "source": "Oracle Blogs",
    "published": "2026-12-12T09:24+00:00",
    "topic": "Quantum computing",
+   "snippet": ""
+  },
+  {
+   "id": "72e6a76a30fa",
+   "title": "QuantumBenchPhase Library Builds Phase Diagrams For Quantum Simulation",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0hvcElKUUt6VmFiQ0RfcXY0QUJhYU1JbTVmYnREZnVwcURLLWlZdkQ3WkpySUY5SU9teEcxNERfU2NNWUtTckxQdnpVWTlEX1ZLWTI2WENyeFlNeFJqTDhGalg1cTc4V2VUUVVVYXg2MHMzdVBjVzU2OXRGN1lKVENLOExBME1Qbmc?oc=5",
+   "source": "Quantum Zeitgeist",
+   "published": "2026-12-12T09:23+00:00",
+   "topic": "Quantum machine learning",
    "snippet": ""
   },
   {
@@ -830,6 +1424,15 @@
    "snippet": ""
   },
   {
+   "id": "a722bef83445",
+   "title": "Anthropic Gains Enterprise AI Share as Model Switching Gets Easier and Amazon Expands Controls for Businesses",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZGY5SHlHOWlsaWhfRktsTE1BOEQ0amc0RFBOSndEX2FZUW85WW5HS3k4NkJfU05mdl9oRXpZUzl6UzlaZHllRTVPM1hsTFpIWVVKZkYwRHFselY2UUloamxFajQ3ZnB2X1lXamJKUF9Xcjl0Vjl0Ty1CdUw5TkxRLW5iSWtqNnAyenlObXVVc0tCaHYxa3kzQmpZcTJGOXZEOVFpWFA4eTk3SURCVFBFWFE2T3FFWHpYZldwZEh3eFMzT3lyRS1YLXdVM05XVUhoQXNZbVB5amhWMG84Y2hMc250VHNpQU45dlhv?oc=5",
+   "source": "Kotak Neo",
+   "published": "2026-12-12T05:17+00:00",
+   "topic": "AI",
+   "snippet": ""
+  },
+  {
    "id": "34d4d6caf94b",
    "title": "72-Hour ARDS Model Predicted Mortality, but External Risks Were Compressed",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNREwzX2E2WG1PRXFaM3NwRVBDNDBBYVA1eXVrMk9hZ0ZnMVl5REd1N2xFUzJwdFFNb3ZJT0Jrd3BRXzhRT1RwMnFrRUhlQzNiemtDVXRUZE5scy16M2VEaW1sNFNra3VjQ0FoWVA5ZGRENmowRklHSm5zVWRsNW51WDVBS0h2LVUxZDhUWURTQWFyOWx1VldWa0I4dE4wdzA?oc=5",
@@ -845,6 +1448,15 @@
    "source": "TradingView",
    "published": "2026-12-12T05:06+00:00",
    "topic": "Quantum AI",
+   "snippet": ""
+  },
+  {
+   "id": "c0d45813d101",
+   "title": "Independent Rerun Questions High Scores in Heart Disease AI Study",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOExXWHVsMWtTbktpWXQyUlhybTVuLURrYWdYOWctUXA1N25aZjlUaXlBcUhVTmlGYjF3VzhGOFQ0NnFyNDFYQUJxSEhEUVYzVjAwUFpWTXNtRGZZOWo2dU44VEs5dGNCbkZQWFZMTlUxNEJ0VE5uZkF0OHNIWEszMm84bllwSjRRa1lDMWRUVHZ3MGJ2?oc=5",
+   "source": "Bioengineer.org",
+   "published": "2026-12-12T04:48+00:00",
+   "topic": "Machine learning",
    "snippet": ""
   },
   {
@@ -2018,15 +2630,6 @@
    "snippet": ""
   },
   {
-   "id": "4e807e000888",
-   "title": "Kevin O’Leary Predicts Quantum Computing Will Become ‘Major Part’ of Crypto Conversation in 2027: ‘I’d Su",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc08wRGFKeDF6MWU5UXF1eXAyNFgzb3h5OEtDc1lTVmdETDlVeW13dkFqWGVvaGZCZ0c1YlJzRHlqZkFxaEFnaE1JUmFPNEROc1ZEQ053V1BEUUZZbU1HWjdQVVd0T1J5cDJHQ3lsRGpSV19mdlZ4MlhsZDBnZlhyMk9uSms4Q2VGQ25VWE91dVlJNE5UYlVJcUl5SHY1cVFkX0dab0oxUWtQZ0FZSmhIR1NrN2QtZndsTExBSUhLUzVlZlpjdlJFZ093bEVaenNZOWNKM0tBYXpEVmVSa25wSHF5dmIxbVk4OUE?oc=5",
-   "source": "Benzinga",
-   "published": "2026-12-11T04:34+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
    "id": "655af29a25ba",
    "title": "Treat AI, data security and quantum computing as one investment theme: CIO",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnVGYndRQWp0ajNvc2wwQVBibnFmWjA1RkhSNk10OWU5M3JCNnRSMndaNTdTQ0NDVlVoX3lzbDlzMEtqakhjMi1JaFdkR1JQRlNoM04ybUlKdzB6YjRxTTMtWlZmRDZuWWxYM0RjOGNiWWlZa1dtZG0yMDY2dUI2TUY3bFluR3VVc0ppRUNDYjRuc1owWUtOLThrVFpGTllZY0FLXzRUdDhpWnhfWkJ0Uw?oc=5",
@@ -2096,609 +2699,6 @@
    "source": "Quantum Computing Report",
    "published": "2026-12-11T03:05+00:00",
    "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "dd976f35b72a",
-   "title": "IonQ and Honeywell Aerospace Expand Quantum Inertial Navigation Partnership for GPS-Denied Aviation and Defense Missions",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVmsyUm4wZDRHY3Q3SWdYQWdVMVhucTlrLV9scUlGY1hqdUlnYjZkMG5LZkNJRVVyM29HWHNIempJRWRoRnNieDZHbFcwajU2Qm9FVzFRMnc1aVg5T2dvY19EaDkwcDNnS1J5Q0Fqd0xBRXN1U2NxVkc2OWhybkxBZFBmSXd4dFlidVV1QWZEcTVOQzJjNHpvbkFzX0JfUi1KMkJWLXZESkZTTnRDRkZWSnpweXBtcF96QU5iRjBuRUd4WjJpSkIzMkttc3E2SVRXNTlUTGZRbzdUUW41QmR1SnZTVnBWdTJ2SlVLStIB8gFBVV95cUxQU3lpcFdxMnY2N3VLbzd6emJ5b1Z4bFBWTm9fRzdSZE1HNW8wRG1NOEY5UzJTNzhJaE1PZ2d2ZFhnTWd5VkRfVXVtWENydFkxRmxDakM2bC1mbmZpZ3RmdWlndlo5MDg1VmRhQVVRZXZiMU01dkVVRkEyNFVtUU15UzlQT2Jpc0VwZXpEdnEyeDFncjZab2tHM1BMZ1JsMlJIcjJ1RjRmek1rR3Q1THoyRlF5YVNYU3lka0E4ZVowSGQ4X3BSTUVoZ3F5cndTNS1jamFRRTNXYU5kUHNITERoUTJLVktVTnBFVUVGM01Ib1I0Zw?oc=5",
-   "source": "Quantum Computing Report",
-   "published": "2026-12-11T03:05+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "9aa29f9fe6cd",
-   "title": "Tennessee Awards $43 Million Through QUBIT Program to Expand Statewide Quantum Networking and Computing Infrastructure",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTDAwOVI2VlBiYjluTk5RQ05SRWdCeUlibG5FdGo1ZDd6aUhjZWxHT05KOGpTR1JZNXpjVWlRUWVweFRMVHdEcUMyWEUwSHhkckowQklGTzlsQ3I5LU5UMVMwOHJWX0p2Q1Jka2xYRGRnc3FSTnl6eFZHOWJjVXZoOFZxek1rNTd0clF4MzhPcEo1WkxSaFJKeEo0d0M3dkpYREI3YW9nMnZISkZBNm1WMldOWXRmRFhiVDZ0UVNmNThsVENrTXM0alB1NDlWbDZhNTQzZEgxeEtsVzBVYzkyc3hMNlo1R2pJ0gHuAUFVX3lxTE5teExSUE1JMXhLNVZ3dG5pSU1RQTlKcFZUM3k0NU5TbmVBWVROb2VoZ2FoQzc1b2E1WkFzT2NsbWxPb0d5U0tpYzF4Yi1IYUpoWWlDQWo2NjlKRkdZektYbENTLUxXWExoYUJhRkU5elRieFFoeV9tRy1wUlkzVEFNUGtNbU5hVTRsMWFUdlAyUVpsVnd0RUczTU83SF9yTUNIc245T2xDLUVXM2dyM1dxUGhKTDNjRF9Ja1hTMDlKdVkxTkc1NXdPb1NkV211T2VpOENidzZzSGhjcWRvVmNiMnhMYU5Yd1V0NHQ3WVE?oc=5",
-   "source": "Quantum Computing Report",
-   "published": "2026-12-11T02:42+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "6189a859625d",
-   "title": "Canton Strategic Holdings on Canton Network MainNet Post-Quantum Activation",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEpRb3BId1RIekdSby1ZZHVSZlJ3WTNBX2tYa3dFbVhjekdXS2FHRlZIMnJPM2V6bDlyQVVTeElzY0lRT1BuWFFWMWpQZnowQmZpakVfRC1LZFVKYlhlZndKSXdORzlrdURtalFsTlZxTGRKNGcwbHo1bDNtaTBZTWNOTkM5WE5oMFhxaUsxUDhnQQ?oc=5",
-   "source": "Briefs Finance",
-   "published": "2026-12-11T02:07+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "a34537bf6327",
-   "title": "Machine Learning Matches Logistic Regression in Drug-Risk Study",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPemM1ckhsTUR1U01WNldObjhJa181R0dnT28yMzcxbHFmLWltVExnalNFQVp3SDRub3pQMmNmQTlhRG5mcG5WcEpPaGxsVzJmeEM1eDVQdC04aU5xOUVEdXdidjhRdWFnNXNINkw4OGxxSmg1MkRHWDdBWTNaYU5tN2YwdWlvcm11MW1kWmV3VXFQZw?oc=5",
-   "source": "Bioengineer.org",
-   "published": "2026-12-11T01:58+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "f261c961c247",
-   "title": "Senate Democrats propose creating a joint select committee on AI",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVBySl9vcnZFd21vbmlTU1lHaW1YYUxnNnhZcDE0ZHdpa0trU0l4OXRSaGxvOVBIc2VlVWwyT19UbVliVDRicXFBYU9nd2htNEpLV3RzUzJsQi1QMG1Lc0J2T21KNUFreUlfVFN2U3FFQjg2ZnR1S0E4anhNb28yRllPcWE3REtRY2RTS3E3WnRfQTZQQ1BlcHdMa3ZOaTJuZUI1MUJiWQ?oc=5",
-   "source": "The Washington Post",
-   "published": "2026-12-11T01:51+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "203225f31b20",
-   "title": "IBM Developed Algorithms For New US Quantum-safe Standards",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pdDhGSDlocnhKMmNXQU9PTHJXR0JHa0NwWXZIeXVSTU91dE56UW1fdWQwb0l2Zndwd01oc0NGYUNqOGRQSHNqM3N4a0EzbGpkejRxYVVWRWVzeHZzUk9FQUw4TF9pWEVBRS1PdUthR3dSTXl2THc?oc=5",
-   "source": "Quantum Zeitgeist",
-   "published": "2026-12-11T01:45+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "c452ed9fa90a",
-   "title": "Datadog Details 5 Steps To Navigate The Post-quantum Cryptography Transition",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR1pkYUxqMjNCY0hRYjE2SS1PS18yVk1naXBEdTZBM0IwbmFsU1p5NmU2dHNLSmN1b0w0Q2FHV2hmZndWWmpWcEtSa3hTWFU2QnRyX05hR1dIREQtTm9VUW4tZmdDMEc3cXZ4el9MeU5peUJiQm9HQlJYTmYzb01iU3RGLWh5M1p5Vnc?oc=5",
-   "source": "Quantum Zeitgeist",
-   "published": "2026-12-11T01:34+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "49d82a568a87",
-   "title": "Google researchers warn quantum computers could crack Bitcoin encryption in 21 seconds",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nMUJDU2w5QUVCNkdiLVdrZnFWWXgxQWZTekw0dXFpV2xrMkUwaWEzaHc5cnA1aWo1NHdGWjZ2Uld5T01mZm4zcjc3SFo0MjByYlNsWk9lRQ?oc=5",
-   "source": "헤럴드경제",
-   "published": "2026-12-11T01:32+00:00",
-   "topic": "Quantum AI",
-   "snippet": ""
-  },
-  {
-   "id": "6825f8a3f729",
-   "title": "Coinbase’s product readiness for post quantum and other cryptography updates",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORHJrdng4N1AtZUk1RUhXYllCSVptQWlnVlAwQzJ1aXlRWTlJMGVmZ3cyV1NvVkU1aUFrYkxJVDQwN0JjbDF4Q3BROWhua3RmbE5sQnJYZ0RyMFRUa1ByMTB6Nmp1Q01lRGFzanBJcFp2WXNyOS1GcTluSWlVTXRPYzk1a2JPWDF2QzFVV0JlN0dmOXoyY3BSQ05mQXExRnY3QjFTeG1MN0Q?oc=5",
-   "source": "Coinbase",
-   "published": "2026-12-11T01:05+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "17ffea0ae046",
-   "title": "Palo Alto CEO Calls Post-quantum Crypto Shift a \"Y2K Event\"",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVdWRk0yVVAwcTFpZUNLdVlxdmZjSXhWc2xRQi1rZGNUUnNtLUdKeHlnM21HVEtyZWpNbTJTVFlOV0hkb0Y5YVFiQkQwTEZZOFZrdHN4ZHVFS1pCa2NMRl9aVzlMTERWVzdkQkV2dUpBYUxqWkhsbXk3NWZldTRhZlRER004ODZLQ2M2LWZR?oc=5",
-   "source": "Briefs Finance",
-   "published": "2026-12-11T00:41+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "98546df8cef8",
-   "title": "Adversarial machine learning: attacks and defenses",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40UmVBeTlKZTB2Y2cwdTNDNWdfNGdlOW1MMGFRQzYxNnMteWo4MUdtbU91eEFSX1h0UnUwSW9paXRUUm45WkhMa2xVaTI1ZXQ2Mjk5d3k0MDlDLWd3R0U3ZUNFR1Q?oc=5",
-   "source": "CASRAI",
-   "published": "2026-12-11T00:39+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "7dfe56c40123",
-   "title": "Google investing $3 million to train over 18,000 Illinoisans for quantum careers",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMnphMUJpZ0dzNnVoNnJyODFxM0x6RGJnVG1XekdCcnZrYVNScFgxaktldHUyV3pJdkdseVZ0dnZCR0RzVWhxSDVybUNXUU83NVlRZllDS2o2dzBqRG9RU1ZrcDR0a0RTeG1CV1o1SS1jWXBjT096VWxVeFZSZlllVHBjRnlMM3pQb0JJOUlfUkdmaFFGTVoydy1JTjdIZjE1cEVua1k1cW5SeGNiNmNoWlRMQlhQaTNDMWJHbld30gG-AUFVX3lxTE4yemExQmlnR3M2dWg2cnI4MXEzTHpEYmdUbVd6R0JydmthU1JwWDFqS2V0dTJXekl2R2x5VnR2dkJHRHNVaHFINXJtQ1dRTzc1WVFmWUNLajZ3MGpEb1FTVmtwNHRrRFN4bUJXWjVJLWNZcGNPT3pVbFV4VlJmWWVUcGNGeUwzelBvQkk5SV9SR2ZoUUZNWjJ3LUlON0hmMTVwRW5rWTVxblJ4Y2I2Y2haVExCWFBpM0MxYkduV3c?oc=5",
-   "source": "WAND",
-   "published": "2026-12-11T00:36+00:00",
-   "topic": "Quantum AI",
-   "snippet": ""
-  },
-  {
-   "id": "72da8e90372f",
-   "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership Under $360 Million Program Through 2029",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVkY4dnlvT0xDWkloZFczTDNCLTBTcldrTjk0TTVXVjRTaDBDOGg2NGVBR1c5bzZfVVNwWmMwVEVHX2NnVnBrWWpRQWpJYWptYWZpMVdRU2l0M21wRk14U0ZmYWV2aHhyUkNIdnZ2RGZDNWdpVE5xeUVCdENTODNMbDh3MjF4bndXakNyWC1DVzB2QzRGeERUTkdCbjQ3TEthcjZvLWdjRzVhM1RRcXg0Q3RaZ3pXVVhUSHNhQXRBRFg5WlhYYTNYYzJ1LXpkWWNlMFkwa0x5bWNVd9IB3wFBVV95cUxNcVVZaVNLVmZyUmVsMW1Wd0ZSZDMtZUxoTzJtd2YxZ2dXYVR2NGFUaHRRSURFZGpXYjQ2TG1UbmpRR3BUM1pYMFdJNHR6UVktUVVSTGlPTlBGNlBDRF9McWtmNE5GVEZVQkFxaVRBVDcyTnJkREdlZVhqRlVPMnl6WDdWdzBiVXZiMTNFbm4zdFdYVW8wWnJ6aFhib2RURTVrdmdUV0tiNng0TS1sMEFMb0hTVWtNbVlzMlpGX0ZRUkRXUmltamdqelR2RHd4S24zTVZuQ2JsZnpqaDRydVpz?oc=5",
-   "source": "Quantum Computing Report",
-   "published": "2026-12-11T00:33+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "d63dacf53877",
-   "title": "Chainlink's Sergey Nazarov says post-quantum security could spare blockchains a card-replacement headache",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53cTFKS1lFLVZyemlaMDFXelRFS3ZSR0otLVdBSXMyT0I4M3BUb0NZZ19feld0UGxuV0NTcGVTUG5UMVYwdkI0RlVlZWUwSkcyd3psN1N6WFE2T3IzeWV5UUdBV3gzU2htSHBoQjdOQU5hWlVwUkUwUGplSzNtdw?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-11T00:22+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "4c2b5fd665a1",
-   "title": "BT, Telefónica Germany & Vodafone Explore Quantum Computing for Network Energy Efficiency & Planning",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYkNNb1lwN0NSMTZOQUd5eUdVaW83YnRuNUdnZndlaFk0LWdRdko5WWZSaGFsQnlkenRWcGk1OTlscFc1S2hOaWZYUjNuQUFUQUYxYkh0Y0xOMXU5STNtdWNzX0FncG16ZGpVcjlfV19oTzhFeGE0R1J6NmU2U0FWMksxVmYwTmt4a21jazFnakloNnZtNm55ZmtVUmlMR0RHR29KQTd1aFJhTklvS3lKb2NZbDNWOUlxSmljRTFhWnJIaTA5NHlreGEwZ1NaR0xIYUltQUNVdGVqcVFIX0pOZGJqMmE?oc=5",
-   "source": "The Fast Mode",
-   "published": "2026-12-11T00:21+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "d17eaf70caf4",
-   "title": "Quantum Computing Research Sparks Market Panic: Bitcoin Crashes Nearly 20% in a Single Day as Global Risk Assets Tumble in Chain Reaction",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mTmptNm1oMG5sbVRxQUtKd3A1RVlSTkJ4NlVHYTh0S0I5ZE9iV0Zfb0dlTF9ONWxtVmhrcldYalgtWW1BNEtIUXNZY21ZRnAzR2FGVU5MUkFQSS1YVzRqNUNld0tzTUMtZEo4M3V3MWNMNjZ4Nnc?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-11T00:05+00:00",
-   "topic": "Quantum AI",
-   "snippet": ""
-  },
-  {
-   "id": "e8508da09b65",
-   "title": "IBM CEO: Post-Quantum Fixes Could Take “2% of the Entire Enterprise Tech Spending.” That’s Budget Taken From Software",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmdUTmVNUWM5WDZ2a1Z5VlUxS3pSS2xGRlhKeEpPWW1IOGlnYXBHbG42WkVOejJfSEY0N085YllRbm9relZnMFBUbzJINEl3TUdvS2QxWDJOUTByQ3NkVUdMc1J2SUZQRzdFYTFWckQwLXVWVWE2MW91WG1nbXlmd2xzMHB6bHllWFk1ZWxIMFdiMDgycTVzZFlNaEQ?oc=5",
-   "source": "TIKR.com",
-   "published": "2026-12-10T23:37+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "6b7e9c6a9e40",
-   "title": "Bullzeye Global Growth Partners Introduces AI Visibility and Growth Intelligence Platform for Enterprise Commercialization",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcFc4THRNWDFObTk5WXBnNi1LZmYwOUpTN0RYcXJJTm5vRDNyaGVhOUxlYU14R19vcVdUU2h2T1M4NzhBVGRkcjdWZHhfSGpQSXJyMjdZZEE1Tl9oS0dzSEdWT2g5V2g2YkhGSG5JUVd0OFh5SVJhU0loTGZjX3otUUtZaDJPdTVtZFVpTE9NM3VRMGtGd1JiVXhqbHRJaGpKUzRoNW9ldWNlY1NBcl9hdHdPZklNNDFDaWVUbWxXRm1JNVZMTzNoSkdCQmVqVTJucUtQc3ZLMUJqQndfaS1TMkg1em5JRTdlc0RwVFhTWDZOc2tTMHA0dVVUNDljMnBmTzcwbQ?oc=5",
-   "source": "USA Today",
-   "published": "2026-12-10T23:29+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "18d11d332b12",
-   "title": "Vitalik Buterin Says Ethereum Developers Cut Hegotá Scope to Speed Post-Quantum Switch: 8 outlets compared",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNjlOVEc5YW9peWluMDB3S2NlUXhsMnJXNHNQMzBnWmV1YTNiZ0s3VWpNUlpSb3Z3M0NHVkNyVzY4ZkZlY1FzdVhLVVZUdEVtaXZheHF4UVV1bVg3SmRzQk9fRGVhVG85b1lsM0pXal9kUWRmSFFCQjdyT093Q0hsbnFpV2ZFcnNGOTZ1cEdvM09mWlAteWNEVF9mdjVxNzdWelltdzhHZ3pHeWQyMkIzZjg5Tm9zemI1TGc3MEw4NmR4SFQ4SzZzRDJETW9iZ3pLdC03cldSUzJoa2J6Z0tGNEt2N1dZRXAxTXc?oc=5",
-   "source": "NewsCord",
-   "published": "2026-12-10T23:28+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "0faa5dcd6946",
-   "title": "Microchip and PMC Solutions* Accelerate Transition to Post-Quantum Cryptography",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGpuU1dVNzNBeTJhYjBQRmJLTTFzZnhXTzhObm16X25zeXpwWVktZS14V1ZCZ1V3dUZfRXpuLXN6UWNpalZWeUNIdF81dldINmVNbURnVDJUZE4yUy02RFRPSzhzTHFkMExWMUFwUGhFZUdjRUF4bkE2TXAxNlZFX0Z1YW1yZ3J6OVBFV1FQRmZVQ1hwSzdxaVZIQ0NlTGdqZTV5WlU5UEladmNZbUIzOUVMYjlFY1lUVkJBMXBicWlMSnNINXZz?oc=5",
-   "source": "TMCnet",
-   "published": "2026-12-10T23:24+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "4abe4c60c1bf",
-   "title": "Ethereum developers outline proposal for post-quantum consensus",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2lLaU5mMW5DZ1RHRmVlWUtiWmJ1VFJPZ3hVTjZvZU1QQ3pwVDgzYWwwNU1GdzcwWTJYV3hkY0JsLWxWOVlqcG1VOHIyajVHQlphRXhyWjBuYmRocFlnNTVEQUpNbnV3dUhzZ3NZdUtpRTk4QmJ2SnZkbVlsSmdMZGdMeG4yYmZwSS1OMkNMWmN4TkFic056MVNIQlN3UHdrY1JJTTh2eEJuVmJTNmh6WDJ4LWlmXzNQS2ZmcG9LaHg?oc=5",
-   "source": "FXStreet",
-   "published": "2026-12-10T22:39+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "ad9b6840e22b",
-   "title": "Opinion | Post-Quantum Cryptography—Now",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yRW9fNHVrUl9MNDU0MVkzM051WUpBcTBzQ2p4X2diQ25uZDR2QXZqaGt1RGJ5RXU0dXY5TmVyWDk4UmFOY0F2ZXpvT1dpZDBfTW9mTkhqSnh2MW1LMDRxQjl4V3pWb2lsZHhkWUl5VGU3bDQ?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-10T22:37+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "7336892a6e42",
-   "title": "AI for Peace: scientists against military research to gather in Paris",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObWk4LTY0OUpneE1iT1hGYXdrQ0l4eTE3U1p4SWRSN2RkbWZVWURWWVZURnZnVW1BTVpxRlAtQXlSR2tUS2d3ZGloek1jTmYxMzVvU3JHTDZ0Q21YcEs2cFdJNnZsZkVYYTZOUldxTF9qNkljZ1R3WDM4LVVSN0N3dzNEWXN4S1RzVWtMblJpeWtRTkgyZ014S05hdXkxY1g5V3d6c2ptcnhIZGJlX3NpQ0ZrSGM?oc=5",
-   "source": "Morning Star | The People’s Daily",
-   "published": "2026-12-10T22:34+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "867b7259a8f2",
-   "title": "IBM and AWS Launch Joint Team to Help Enterprises Move AI onto Post-quantum Foundations",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOU9KQWw1NTkxWHFuR1hYMEVDdW9kQTd1cmtUVTU0TXJSN2dnTkdZUk5WZ3BEdGpkTnZ2UTNqR2RfaEh3LUVHMWxpMDdxaGFWMmV1ZFVwOGlXSlVKQ2s5WjRBc1VjYWR2Z3UxNTlSaUl0MTVxLTlCX0FJeFZnRHNvRkQ1YlVudFpqRHZ1V3Job0RCZw?oc=5",
-   "source": "Briefs Finance",
-   "published": "2026-12-10T22:31+00:00",
-   "topic": "Quantum AI",
-   "snippet": ""
-  },
-  {
-   "id": "76b813410486",
-   "title": "D-Wave CEO pushes back against growing quantum computing fears",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04c20wenNNX0RRZnZtMEZqbHdMVTB3QTVuVDRuZkZkenNNZEhxY2ctRGZlRm14NFNLU1otRVZXUXhvWHBFOXUzVWpBVUlMUGFTS0Nub2JCWTJzS1U?oc=5",
-   "source": "Fox Business",
-   "published": "2026-12-10T22:24+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "5ab5ba43984b",
-   "title": "Lattice Semiconductor: The Post-Quantum Gold Rush Has A Hardware Winner (NASDAQ:LSCC)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkd4LVZIMEw5OGY5azVyXzVWeG9veWJqNk54Mkd4V0FkS0VrVG9zWHpZREVCUFNIUk45aTFCeGY5dXBMOElwcVRVZ2F5WEs2N19CSVNmWFNJQkNCU0ZqZGdodi1OQTdYVkttcFFkZWxhT2lVVEVlcUstM3VOUWdnRFhLMm96Q1dJQ01sWUlmSVZMZ1czT2o0VzlvSjBZTklaekN4Zjlyc1QyTDJ2RXpEbA?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-12-10T22:24+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "34d42c33b32e",
-   "title": "PPPL: Unlocking a Decade of Data from Fusion Energy Experiments with Machine Learning",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWFMVk5kZGwtQmx3TTYyVURUUFBhcV9XU1FHd1Q4Z3F4X2RIQVBLTk1BTkMzcm5kRnBVam05S0doSndZLWVMZDktc0V0UzQ1OWNMbHdLYTBubVdfQVdoSWthUWtNQ3pMN2h6UXIwRkQtZUVpTnhjaHprYTZoNzFCdkVlN3dmb0s5d1hHZGM5NnRjWjNCbTV1ZUJDUUtKa2lyRGVxWVN0WkZISlFqYmhfZllKSGxsRDQtQWtMNU9lbw?oc=5",
-   "source": "HPCwire",
-   "published": "2026-12-10T22:23+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "67b40b90703d",
-   "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GdW5vR2lZSXk4R0pkNDM2eU8tSkxrT2pYOUFTN1F0VGpWWVg2Z1lvU1VZXzJNczZIV3g5OFZuMTZ0YUtDeGprRkdnbkZEbTY0U0FwMXpGNjdISnQzdXZ4YzM0MmM?oc=5",
-   "source": "Apple Machine Learning Research",
-   "published": "2026-12-10T22:06+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "82ff734e6e9d",
-   "title": "Goldman Sachs MD Vivek Bantwal endows AI leadership position at Wharton",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGo5WFlEWHUweThhUklXcWFJYThSWDBJREFDLVprV3NBajBxSWQxSlZKWHBKWUNsazJzdDh0cFVNQkR5N0JvVjVmc1ZmbzBSbUJKYXJaRzMxcXJSM2lOV0ZTMENCMDJaZzNiaXBiRXJBRTVabGdPTTZzWXRwck9LWFBCekZrZjJxWmtYRFN0NDgwWk1xa0I1Sjlrd2lzTDBNbG9hUUlmbHB5aDJRQWt4QURDSXdhNnVt?oc=5",
-   "source": "New India Abroad",
-   "published": "2026-12-10T21:55+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "72e15d7db0a3",
-   "title": "Mask Coverage And Shot Precision Matter For Quantum Neural Networks",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObGtwSUhxZk9TWmxFUXBrZFQyb1ZZRHIyU2ZCNXJaSkt1d0xKbzNabFN2bkhWdUoyZHFBTmo3aW1rNFVUb0pLZzBfdVh4b3l2emJlTmFmOE9OakZ0RHAxS1hIQlFaOGF6dzVTNDRqQ2FLOGRUWjZMb1FmRm1EejQ1Z21R?oc=5",
-   "source": "Quantum Zeitgeist",
-   "published": "2026-12-10T21:44+00:00",
-   "topic": "Quantum machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "ab0555309a34",
-   "title": "Reducing Insider Risk at Frontier AI Labs",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OYW5SY1hfSTRqMUcxTms5U3lwTnFEMmNNRUZoZ0c0VG9wTTM4Y1NuVkVmTWFvN2E5enZta1BnSmswbmdvWURtZ3VyZTBQN01rMXhONGZJakJIU2k2algtOWdfbkhKSXJP?oc=5",
-   "source": "RAND",
-   "published": "2026-12-10T21:33+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "4e845998117c",
-   "title": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5",
-   "source": "JD Supra",
-   "published": "2026-12-10T21:08+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "11ac4bbf8d2a",
-   "title": "Gov. Spanberger announces A.I regulation and safety agenda",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHpab2M4RlBUc1FEb01mMEUycW1NUHl0SFFYNEVoaWZmZWpiSkVLSjR3QVFiaXFjNV8yWGFmYjRWd3RySldZOGJrNzNJZmZQM1h0cEZ0NmVCN1p6VGctZUgxODlnQjNQTl9ELVVtNUFoYWREU0FBSzRfX1hwYndsbHA3blFlV3Y0RnBjTzlJam5XRTZtdnc?oc=5",
-   "source": "WSLS",
-   "published": "2026-12-10T20:57+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "36a3a926d924",
-   "title": "Senators grill national cyber director nominee on post-quantum cryptography, conflicts of interest, federal staffing levels",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFIxSEl4Q19oV2lSQlNBVkRmS3NoNWZpbldTS2dPbWlPa001aDZFbGJ2dDhfcTZIeUJGVTNpSTFhWkxnRkhYZk5wV0owVW1zcUxPeWlWRHB2Q0hURVU3SmJ5NkdMSGF0dXU1TFFOdU1LaEJuZUsxMkJ0dEZuekUybklEYUtHZm82OTVr?oc=5",
-   "source": "CyberScoop",
-   "published": "2026-12-10T20:43+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "5edb4c4baa3d",
-   "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vd0dkaFJUOUN3Z2pEdzIwcmE5eXl3YkExeEVRaHBDUnYxZFRDeEE5TW01eURmM1c0Nl84QUhSV1FEZ0ZMRFI0OENfcmtWSU9GNWtVdXdkSkRSOUw5bkVqenJrbmExQ2JWbndzZlpGODJ1SDg0REFfdDdvdjMxRUk?oc=5",
-   "source": "Apple Machine Learning Research",
-   "published": "2026-12-10T20:36+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "1369d433d398",
-   "title": "Federal agencies look at workforce development when part of the workforce isn’t human",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOangzY0lpVVNVT1UyLVhxTW4tcDlrSFdNRzVPMFFfT3NoZEZtZk9YOXo2eGdFTnNSSGoxMGR5YXBqZkdxZjYyYUFIQm9vby1WQm5RMEFTVEJDMUI4RUFLZjJEX1FUcE5td3pQalpwUTNkZUxSWVNQSTU1d3FjYzJqZE9oYkU3TGtnUEdzM18tRlcxdUFfMkl3OEFKR2QxenVCS05vMFpSdHAzc0JIWEl6cXlCaTNPR3AzdktSWjlTTnY5MkNVanFySnJsa3k0bkJtc2s5eDVuWWZ0Uml3U2RzUUt3?oc=5",
-   "source": "Federal News Network",
-   "published": "2026-12-10T20:27+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "78feb59e5756",
-   "title": "Buterin Moves to Strip Ethereum's Hegota Upgrade to Its Security Core as Quantum, AI Risks Mount",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5idFdnSlZ4Wnd1bDRtMVg5eFRzR3dlR1ZXVmtETXR3WlBlYms5ZVlsYndxUlFuUm5VazBPUWwwZW1taWtSLVVzbGQ1Y21UVUZRMnhFOGNmNFNYZEpIYVdXZ0ZDY2pGUlRBenY3QlYxQWo4NWt5QlE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-10T20:25+00:00",
-   "topic": "Quantum AI",
-   "snippet": ""
-  },
-  {
-   "id": "48a88443d56f",
-   "title": "AI strategy: 3 steps to build proprietary intelligence rivals can’t rent",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORk1DVzVFM2xyR3oweGpDQ0NqbEZwNDJHTlRjbm1CV3ZDYThhdFZ0UEtFaWhjN0R6Vkl1Yl9BQ3pVTjNJTjl6RGxoODlVS1hGMW9LblZjb3BaTTMxZERQTDh1RTRtSDI2bVlUaFd4bTFUcHpIclBlVkJWN08tUGMxRjc4VHBiTEsyY29Xdmk3Z3AwdE1iaUZvUl9LUXktbWpYRUZ2ODhmSkhNZkNVVUVXRg?oc=5",
-   "source": "CIO",
-   "published": "2026-12-10T20:21+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "f150af93382e",
-   "title": "Bitcoin author Gigi pushes back on a rushed post-quantum fork",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkY5OXF0S2VjVVk5b1hwUUF1Zm83YXhhaGo5WE1XZV9WTXNkd3NyNHNnNkNiN0xGUkczeTJaMGh2bjJoUmdCLWRGcGJ0Ujc5cGJBZ1NnWUhOM0Q2ME5lNEd2ajdzYzNyYThQQXdmNjJjLW1wYklEdllWN0VIRUN0bndsdDVldG1qT0M4Vm1qNjlMdnpfSGpIU2NWTC1wbDlSTnNCRmVERUVIT1Y0NE9WcVF4dEtVa1RFTTViTGxuVmtZMVBQ?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-10T20:07+00:00",
-   "topic": "Quantum AI",
-   "snippet": ""
-  },
-  {
-   "id": "cb76ee91fb25",
-   "title": "Post-Quantum Cryptography Readiness with Cortex",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLVl3d3EtaUNvM1ZrbzktZjFrM2dGVGo0SVpsSlRMOVNtYlpFYms4eDh4empzbFZBSGNrNFJYRE1kWFhzdHBHSUgzYjJqdnJyRnI0bTFpWXRZeDFuWFFEa2N6a09rcTRhMFNFSGN6emxpd2NCcFNlZ1p1QXFMY3NKOHd6LVItUHctcjZDTWhDRVlTRTZORTgwVjZRZGNDc1NWWmoxeXNwOFJKZw?oc=5",
-   "source": "Palo Alto Networks",
-   "published": "2026-12-10T19:47+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "1566a7a6f37a",
-   "title": "TECH IN TRANSLATION: Everything Federal Officials Should Know About Post-Quantum Cryptography",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDQ5VnRaNXNOeUhjU215d2VxX0cyRHQzZGlpSUVBczFvOVNDdGZyektCdHozcm9jdGQ3X0ZoRE5sOVIyckJEeG04TDNySkVSTFBLSjFsNHpRTEZDek5NRFNOcTJZVW9iQU1LNkJRV1N3UTFnR0hBalJfUWZhYko4Ykc4MEFlWnJ1UDVjNE92UTZxWWtMVTlXMlZyQW5lOUdRY0Q5WUdyQ25zTC0ycmpTc0JSMC1CYlZIa29tYWtId2ZqbWs0T3R4QWIxdWVrQQ?oc=5",
-   "source": "FedTech Magazine",
-   "published": "2026-12-10T19:40+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "266c75c171c6",
-   "title": "Department of Computing research accepted to NeurIPS 2026",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNVFYVFhKV0RMSmN1ay0wQ19TN3Y5Vmh6RkF4c0ZVc0tPU0RBUW1zQnJUOXVBYm9xTnZJeU52M29ROUJZWmdqU2d6elZsNkNnckd6S2Z4cnl3aTRRVDZDVGtxdzZfMzd1allMb0hMeGdvbVRVYkZXT1NsRGRrZlFHWHdaby1mNXlXd29DMHpnSThaTkk1VnVkVWlNQ0l6RV9JN2ZTMktKSEdFMkRjbzh3VFNxa0ZiRmFGS2NodEpoeU10Tm1H?oc=5",
-   "source": "Imperial College London",
-   "published": "2026-12-10T19:36+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "2153c3159bee",
-   "title": "This cloud business stands to benefit from AI growth and post-quantum cryptography demand",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUjM0SnEyS2xIbVRXTVgxQWhZYVJkRmhVakFvcmYtbjNyQmM3M1JIcTc5VjZSTHU1ajRMRHFrRXZna3d0MTVLNVBjSlJzR3hYTlZqWnkzWWVKVGtNLXlSRXh6MEJEOXFQZjN0UkRNMG5aUHR2ZGM0cGowNFpxQ2c4bVlWSmZlVGdZaDVpWmhtY1JUdzJURlowTmdOdk4tU2p6OUFjS05xZThrWG5wVUhsTzNWVDA2b3N1OFlSR1p3d0NfajdQeFZmbnBPT0g?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-10T18:59+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "ee04f4ea4d6e",
-   "title": "Post-Quantum Readiness: You Can't Protect What You Can't See",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oX3ctRkNRTHJOVXphM3dPeGRveW5kTlRoal9tX3dQQVFQZEJNdm5MMVU4eWdVb2owaGJSVnZrcjY3em5JTGxQYS11ZXNramhQMGtjTFhaaVpJbFEtX09OTA?oc=5",
-   "source": "Lookout",
-   "published": "2026-12-10T18:46+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "663ca02f6859",
-   "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZmZ6T1ZySXowMms1dWZoMzhXMmp0YXk4bmVldjI4UXJ2MktoSFp4dkhkR2hkYkVDTkZRYVN3ZkxzdDdyeFhyZ3lKSmNyb1p3ZkRaSVBPRlpfNENpSE1uTF9raU5iYUQxQ2pZaVM4NFI2ZEFwdFZhblUzMlZsVGJrQ3JuSnJYc3haMDlwS2hrTUtXYkp2Y1lnNU4xQmhYWTd5ZVM2QS1NVjVxQkF0ZHdWeVZIbU5GZGlSVG9oaFdDTkdsbVVRUWMxOUZ3cm1BTWxDekcw?oc=5",
-   "source": "The Block",
-   "published": "2026-12-10T18:41+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "23701d2994ad",
-   "title": "Coinbase Sees Inflows into ‘Post-Quantum’ Custody",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1FQRjMwYmJsekFWWUU4WU1qck1rc2dNVFdTQ0MwSVBTX2NfdjFtRlQydEFtSUNOWG5yT0podEl0LWdDUmFMSTZubDZxN1VEb2hLNVRYODg0WTJwMHpsNVI3N3Q0dHQ1ZUlKR202ZDBxRjJHMXJYb0c5OFVuSHZiV19ZTWlrOUdCaF9n?oc=5",
-   "source": "Traders Magazine",
-   "published": "2026-12-10T18:34+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "6445dfe41e8f",
-   "title": "D-Wave Quantum vs. Rigetti Computing: Which Quantum Computing Stock Is a Better Buy for 2027?",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXZmWE01dWZwY1QyS2UzSUVoakNXT3J3Z1NsYWxFZVNfSVNTSWxHcV9DaEh4X19wc2w5U0xFNjFRdFZuRDdLTlk0a0FjSlk4dFd3ODh6STVydUdOY25NMks0YWZXSnduZ3l1RUhaSkNnU3BoN0ZwUGRSQmQxclQ3eG5Wel9XaGU2bkRJTlhlR0V0YmdHUkpUWnNRQjF1eC05RUU0Mmg1Y2tWRm1pWFFiNFdlR0VEQQ?oc=5",
-   "source": "Nasdaq",
-   "published": "2026-12-10T18:23+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "fec10755e43f",
-   "title": "The Coming ChatGPT Moment For Quantum Computing",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbC1STUctTFJZZC1EZzBOT2xKSmhLNEN4NVk2dGVzYjFPM25DQkJiYXdKd3lXdmtJb1JYb1Q1Rl9ETzcwa2FkY3pWa01mZVBaR0pOWDRxS1JvTGlqNGdpd0s3eDgyXzJRQUFqamU4SUNVeVhVWTI3NHh6RWhJbk1uLUE1LXJDOWd3aGJTMkFDVENFUWxBcDNsbmV3UlRVVC10dndDT2dn?oc=5",
-   "source": "The Next Platform",
-   "published": "2026-12-10T18:21+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "2673b18cbc04",
-   "title": "Before Unleashing an AI Agent Workforce, Understand the Risks",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmVNa2VjMXdKZnFxdUJlM3VIVzlnZnMwZjNicnVwN2ZtaVQxZi10TXJrSzNXV3QxdS1mbDlNeWVOQWxOOWh6ZUcxSTFJQVoxTlVOM1ZubG1kejc2QkFmTk1HNGprSnRDSGZ3ZVZqbkZiaTdKNmhIRU1MbndVaVFYUWpoNlZhb2dtWG1KcXNnRnhydUZEcDFkTUFRSmVlRjJOYmw4N1IwVVVTMDhX?oc=5",
-   "source": "GovTech",
-   "published": "2026-12-10T17:33+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "acc8fc21f293",
-   "title": "1 Reason IonQ Could Be the Best Quantum Computing Stock to Own for the Next Decade",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZER1eXdGaXBIdnJ1dEp5LU9xbFZseFF0bDQwVFRoR05WTVVnRTY3QjNlWnBJdFpaOUE1Y2J6bmkxZDRnREhFQVBSTzgwdEF3M3FRYlBOeTN3blA2MEx3U2k5YWtpaXBRVU5RZnJnYlhGcGxXcW80N3EzbGlscWQyX2Q4R1lRRktRYmQ4ZjdLTFJ5cHVtVWJoRC1hSEhuQUlIXy10SkVmX25xeVhLaTZQZ1dtTGdVRHE3eGpPZG9QNGI4d28?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-10T17:15+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "2ab7e523067c",
-   "title": "Mayo Clinic Develops Machine Learning Method With 84% Accuracy For Bile Duct Cancer Molecular Subtyping",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5",
-   "source": "Pulse 2.0",
-   "published": "2026-12-10T17:10+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "a965dadf0011",
-   "title": "Classiq and ParityQC Complete First Phase of EUREKA Project on Connectivity-Aware Compilation",
-   "link": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-10T17:10+00:00",
-   "topic": "Quantum computing",
-   "snippet": "Insider Brief Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC‘s connectivity-aware quantum Fourier transform (Twine QFT) within Classiq‘s synthesis engine. In an eight-qubit benchmark on a 3 × 3 grid with nearest-neighbour..."
-  },
-  {
-   "id": "ea83eb77e0cd",
-   "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
-   "link": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-10T17:04+00:00",
-   "topic": "Quantum computing",
-   "snippet": "Insider Brief Infleqtion and JPMorganChase used Infleqtion‘s Sqale quantum computer to test whether 30 logical qubits could help group simulated home loans into mortgage pools that meet specified requirements. The experiment used nine simulated loans and three pools, with the..."
-  },
-  {
-   "id": "56ee3e00cf2d",
-   "title": "Strategy Is Down 6% Despite Google Research Showing a Bitcoin Quantum Attack Would Need 13 Machines Built on Technology That Doesn’t Exist Yet",
-   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS090TlFxdmItanhKZW5tN0JFTVp3VVVvM2YySkxDZTBEZkxrV1VjOWphUWp5aUNNNmRnZl91a2hrWkZlb0hPbDZDYWhHSUZPLUdYMDNRQlhDQ1ZzTkVMRVFCVWVrNlFTeU95RVhKbDhIN2phTTc2TmFhYlI2SGJETEJySXhFNTN1SlJ2N1ZuUGhfdTQ4eWQzRjJGZ1ZuSDVqVF9FM3NyaWZXUGo0dWZDSVp6NDJUSDBSdFdZY3BDWFM1VzdfU0c5eF90WFhlWjRpNEhMR0tnOWR1REROTHMwUERFWmlvRllMR19IM2VXbzgxZXZUMjgxdFR4VG9wa0VNSUoyY0hYbnlLNl8yalc5QnNmcElnMzFLeXd0ZTdESFpYemF4LVhSdnZ6VmlRQjlzTTBLTERrRWFHQUJLZ2hjRXhybm9aTEsteGc?oc=5",
-   "source": "The Globe and Mail",
-   "published": "2026-12-10T16:59+00:00",
-   "topic": "Quantum AI",
-   "snippet": ""
-  },
-  {
-   "id": "bc39ea2dd0e5",
-   "title": "IBM CEO Arvind Krishna: We see ourselves as a leader in quantum computing",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSGxMUk1OVElnckJkdzZST1lHZ2ZQV2M3dExpRnAzRXpKazlHVmNQVk5EZlZFeE1uUVdscjF3LXFINHpGdGFFemVVWDNXUHhFaDJJQXdkbWlTM29JOF9DaDhIcnRfVWlNbnFmbDVRRTVVNlVwN3RzbVREbTBEc2pVdWxkd0FuTzJ0MTMwMTJVWGVBLU9tUzBQQ3N3WW5tSVFGUEVEenhzb09Oa3JaN2psNkV5Y1JUQQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-10T16:57+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "45b2c1456508",
-   "title": "Omni expands AI investment with new tech-focused role",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTBsUjk4V09JZnhWUkVaM1JzVDg5Wk92TDdveTdEQVRTMTRMSHNjNHhscnRkQi1QcWl6WF96OEpNYVo5R05Pbk43QzFGcndWU2pjY2hOeV96T25tWjBfV2NfRDJlLXRiUi1KNk1CSEtQemFqZjRoY29kUEg4NGExUUJjTGc1VGYwQ2pIQUln?oc=5",
-   "source": "Hotel Management",
-   "published": "2026-12-10T16:56+00:00",
-   "topic": "AI",
-   "snippet": ""
-  },
-  {
-   "id": "c598c3bdddd2",
-   "title": "IBM Forecasts $30B Revenue Potential In A Decade From Quantum Computing",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekJuNWJib3FSQUswa01XaGxTSF9uVFo0R28zOEFwUVJncnVvYThvaHJoWlFxZXN0T1M4dHE5Zkg1Y2JzWnFacENjRDBjZVJIVlZOZnFhS3BSOUpieHhaWUtZNEc2RmV4VW0tUXYxTkY0cUVmbUhaQk1vbVYwMUctdk04NTMxcDJCRC1vYWZqV19OYkcxdE8wSnVDQW5BLWE5?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-10T16:45+00:00",
-   "topic": "Quantum computing",
-   "snippet": ""
-  },
-  {
-   "id": "a199d7c9f5a1",
-   "title": "UC researcher uses AI to uncover hidden communities in social networks",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tSUJqWTlKc2dKZHE3SERJN1dqWG5zQ2Z2SXhWVWpjb0RNbGlQeUJVT3QxVkRNVjlLcEgwMjBBakExMXJMZW9yREdHQ2pBSkV4NHdPZzdWeHZtQV9xVzhaTVBiZnp2dw?oc=5",
-   "source": "University of Cincinnati",
-   "published": "2026-12-10T16:40+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "8391d0febc15",
-   "title": "Linux 7.5 Trusted Platform Module Code Preps For Cryptography",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJcXVRNElGZW9EYm5FRmJhVFdEOURMMjNxMmIwVHh5WTVYRVFkZkswQmRDLWlXbVVZZ2VvSjRldWZqZEpSRThyRnh5T0RWYW1teC1EdEhUNm1qdWtBdTZsZDU3YlMtMmRhMWc?oc=5",
-   "source": "Quantum Zeitgeist",
-   "published": "2026-12-10T16:17+00:00",
-   "topic": "Quantum machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "601e5c045348",
-   "title": "Harnessing machine learning to advance health tech in plant-wide vaccine production",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1pYMmF1blk0V0tfeHR3TkFvOW1hRDhLMjhrMlJRSWhJQzJuelRZMmFXU2ZOTmNha3pqTXBrdUltQm83SG5OWmo3NzQyajlfV2ZNM2xKNk14RkRxQ1pQLWNTdXBWN3ZsLUpIcEg2OXNvdG9pOXBfRWZMa1Z2TU5hWG1XcjkyemRLSWhoQTZrdWktLTIyRXhFQ09GUWs2VHNna1F5dDE1WUQ?oc=5",
-   "source": "University of Waterloo",
-   "published": "2026-12-10T16:15+00:00",
-   "topic": "Machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "063709f0d8b2",
-   "title": "New Protocol ‘Purifies’ Qubits to Preserve Fragile States",
-   "link": "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-10T15:58+00:00",
-   "topic": "Quantum computing",
-   "snippet": "Insider Brief MIT researchers developed a protocol called quantum purity amplification that reduces noise in qubits without requiring detailed knowledge of the noise or the quantum state. The protocol combines multiple noisy copies of the same quantum state to produce a cleaner..."
-  },
-  {
-   "id": "77e302e3cbf4",
-   "title": "Aegiq-backed University Of Sheffield Spinout Will Build Next-gen Machine",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sQWFCUnh6ZzdZY3JxaHQtY3E4dy1sbFlDQXdmN3VQWDZ5cTJxTzVpOGZrV2VpTEpoZjlpWUh6c3ZyQzlSWVlYSndLWG9mN2MxTXp6Z1JYUzhJVVo0Y0lieDNjWEk4aWdoYVRFZHpYX3pEazJTZk03cw?oc=5",
-   "source": "Quantum Zeitgeist",
-   "published": "2026-12-10T15:52+00:00",
-   "topic": "Quantum machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "d07edd622ccf",
-   "title": "Finnish Quantum Firm IQM Sheds Shares After Option Rights Deal",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Kd0VybWlwVTg5azNHbGRRRXozRXFqZGk1R0xJWjZJUWxWRDNWbzBSSTc3Q0gzUEg1M2tPUFpxWXJHbmdaUmRQNWdpNUZXV1hfNUpkS2MwaVZ0SmZjRVlFdUNEZjhnaXpwV0VQcWxKNA?oc=5",
-   "source": "Quantum Zeitgeist",
-   "published": "2026-12-10T15:52+00:00",
-   "topic": "Quantum machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "b5c14f6f59bb",
-   "title": "QuantumCore Ships KI-TWPA Amplifiers To Top Quantum Computing Firms",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQXZXb2ZmYXYyWDBWQWp6Q2NaODctd1V2aE95QU05a1Z4N1VyVkx0Y3F5ZE1jM0diZ0RmNEM4aWlBaWY5ZmNSVV9hQmVIQW5UZ0JQeHlGejBUdDlzWE43QWxXX3h4UlZLWXdNSHFmVUs5SGdoZ0ttQWUzNXBjdkVxUEZR?oc=5",
-   "source": "Quantum Zeitgeist",
-   "published": "2026-12-10T15:52+00:00",
-   "topic": "Quantum machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "da5ee058f03c",
-   "title": "Amplitude-level Data Stays Quantum Through Each Layer Of This Network",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CTlE4SHpRQjBBa09IUHVGYmJCZDZGUFpxamp4QWxiQTVIY2pUNFdSS0lieUZfQjBNMFdVNGlzSTVjQndfRzdyY2dZcHM2RWREeTRVQ2RGWWJoczZfcHJadUllSGJ6VUFHbXJxd1NWbzZGQURUOTlpSmYteENLZw?oc=5",
-   "source": "Quantum Zeitgeist",
-   "published": "2026-12-10T15:52+00:00",
-   "topic": "Quantum machine learning",
-   "snippet": ""
-  },
-  {
-   "id": "77c48fa2f548",
-   "title": "Tezos Post-Quantum Account Design Targets Early 2027 Rollout",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0pYRlprdndoUGNPZVZkNS1JWVBLUDl3Vi11U2c4MUxrc3d2OF9qbzFUS2tBWEtmMHdyaGw1YlFmMHU5OUUtYXdZQ0JNRUw1THRmRWpzZlllN0FaeXhQLVAyZGtaNGtoWndpWF9WcW1HNm9jUjIyQnBEUU9xZ2hBc0c1cldjV1dBdld1LWp0N2VHcmV1TF9FMjAxWG8zOHc?oc=5",
-   "source": "FinanceX Magazine",
-   "published": "2026-12-10T15:50+00:00",
-   "topic": "Quantum security",
-   "snippet": ""
-  },
-  {
-   "id": "bd6a246ec034",
-   "title": "Transitioning to post-quantum cryptography: A practical roadmap for organizations",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGkzc0lOV1dEZlJCbS1uUkY2NlM4NGRLU0hwYVV1NDJCVzExN2haSks4SmNvU0NlMlNUUUtNcTVtTWpTbVNTMGtlS01nSGVUdU9hUThfejhzUjBndGZ2RTRRTlpCNk5BT1BWSUxYWWNmQmczLUt2OGI4RWNWV1hrLUt6c3RoVVBHUjh4NzFqOERFSDdLS1RZZHpXVVRDeXVqQmlEWFhXY3VXLXJxVE1SaW1pZ3RlaHFjMmJJaTBoWnhDMjRjWEV0cXNUQllWTlh3?oc=5",
-   "source": "kpmg.com",
-   "published": "2026-12-10T15:50+00:00",
-   "topic": "Quantum security",
    "snippet": ""
   }
  ],
